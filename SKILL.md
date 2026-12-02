@@ -61,3 +61,18 @@ Putaran dinyatakan selesai hanya bila semua ini benar:
 3. Tiga frame terpadat diekspor dan dibaca sesudah perbaikan.
 4. Catatan perubahan menyebut per jenis perubahan dan per node yang dibuang atau digerakkan, dengan alasan.
 5. Em dash nol di semua tulisan, dihitung Python.
+
+## 9. Peta repo ini
+
+SKILL.md adalah lapis operasi: aturan yang mengikat saat bekerja. Pengetahuan penuhnya hidup di folder knowledge dan snippets, dan keduanya bertumbuh bersama SKILL.md:
+
+- knowledge/inventaris-kapasitas-figma.md: inventaris kapasitas FigCraft dan Figma API hasil studi REL A, entri per entri dengan status terbukti atau terdokumentasi.
+- knowledge/playbook-best-practice-ux.md: playbook best practice UX (termasuk sapuan Nielsen permanen) yang menjadi dasar audit.
+- knowledge/playbook-teori-desain.md: playbook teori desain DKV hasil studi REL D.
+- knowledge/kurikulum-studi-dkv.md: kurikulum studi harian Minji dan catatan progres relnya.
+- knowledge/playbook-kuota-dan-perkakas-figma.md: hukum kuota MCP Figma resmi dan pelajaran sapuan keluarga perkakas.
+- knowledge/evaluasi-figcraft-2026-11-15.md: evaluasi FigCraft yang menjadi dasar aturan FigCraft-first.
+- knowledge/templat-design-md.md: templat standar dokumen DESIGN.md.
+- snippets/: pola kode FigCraft yang sudah terbukti di kerja nyata, satu berkas per pola.
+
+Aturan tumbuhnya: tiap pelajaran baru masuk ke berkas yang tepat di repo ini pada commit berikutnya, dan bila pelajaran itu mengubah cara kerja, SKILL.md ikut diperbarui di commit yang sama.
