@@ -1,0 +1,29 @@
+{
+ "format": "figcraft-node-dump/1",
+ "nodes": [
+  {
+   "height": 800,
+   "id": "0:1",
+   "name": "01_Flows",
+   "type": "PAGE",
+   "width": 0,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "height": 1000,
+   "id": "1:3",
+   "name": "Alur A",
+   "parent": "0:1",
+   "role": "section",
+   "type": "SECTION",
+   "width": 1800,
+   "x": 0,
+   "y": 0
+  }
+ ],
+ "page": {
+  "id": "0:1",
+  "name": "01_Flows"
+ }
+}

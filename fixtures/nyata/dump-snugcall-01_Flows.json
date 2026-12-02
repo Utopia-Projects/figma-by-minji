@@ -1,0 +1,4804 @@
+{
+ "format": "figcraft-node-dump/1",
+ "page": {
+  "id": "2",
+  "name": "01_Flows"
+ },
+ "expected": {
+  "screens": 48,
+  "flows": {
+   "Alur 1 - Onboarding": 12,
+   "Alur 2 - Loop utama": 22,
+   "Alur 3 - Bantuan": 2,
+   "Alur 4 - Pratinjau Unlimited": 12
+  }
+ },
+ "observasi_spacing": [
+  {
+   "path": "S01 / Welcome (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S01 / Welcome (Dark) > Content (auto-layout) > Notice",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 8,
+   "unit": "px"
+  },
+  {
+   "path": "S01 / Welcome (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / Overlay permission (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / Overlay permission (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / Overlay permission (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / Overlay permission (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / Overlay permission (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03 / Notification (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03 / Notification (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S03 / Notification (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S03 / Notification (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03 / Notification (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / Apps setup (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / Apps setup (Dark) > Content (auto-layout) > CheckRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / Apps setup (Dark) > Content (auto-layout) > CheckRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / Apps setup (Dark) > Content (auto-layout) > CheckRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / Apps setup (Dark) > Content (auto-layout) > CheckRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / Apps setup (Dark) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S04 / Practice (Dark) > HoldPill",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / State - Returned without grant (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / State - Returned without grant (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / State - Returned without grant (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / State - Returned without grant (Dark) > Content (auto-layout) > notice-action > Notice",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 8,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / State - Returned without grant (Dark) > Content (auto-layout) > notice-action > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S02 / State - Returned without grant (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - No apps chosen (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - No apps chosen (Dark) > Content (auto-layout) > CheckRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - No apps chosen (Dark) > Content (auto-layout) > CheckRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - No apps chosen (Dark) > Content (auto-layout) > CheckRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - No apps chosen (Dark) > Content (auto-layout) > CheckRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - No apps chosen (Dark) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - Empty list (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - Empty list (Dark) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - Load failed (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - Load failed (Dark) > Content (auto-layout) > Notice",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 8,
+   "unit": "px"
+  },
+  {
+   "path": "S03B / State - Load failed (Dark) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S04 / State - Practice Blocked toast (Dark) > HoldPill",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S04 / State - Practice Done (Dark) > HoldPill",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S04 / State - Practice Done (Dark) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S04 / State - Practice Done (Dark) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / Home ready (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / Home ready (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / Home ready (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / Home ready (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / Home ready (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready tanpa pintasan (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready tanpa pintasan (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready tanpa pintasan (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready tanpa pintasan (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / Armed (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / Armed (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / Armed (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / Armed (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / Armed (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / Armed (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / State - Armed tanpa pintasan (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / State - Armed tanpa pintasan (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / State - Armed tanpa pintasan (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S07 / State - Armed tanpa pintasan (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S08 / Active in-app (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S08 / Active in-app (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S08 / Active in-app (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S08 / Overlay (Dark) > HoldPill",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S08 / Overlay siaga (Dark) > HoldPill",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S09 / Stopped (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S09 / Stopped (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S09 / Stopped (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S09 / Stopped (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S09 / Stopped (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S10 / Failed (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S10 / Failed (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S10 / Failed (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Loading (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Loading (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Loading (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Unavailable (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Unavailable (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Stale (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Stale (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Stale (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Activating (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Activating (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Activating (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Stopping (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Stopping (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Stopping (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Preparing (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Preparing (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Preparing (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Needs permission (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Needs permission (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Needs permission (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Needs permission (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Needs practice (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Needs practice (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Needs practice (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Needs practice (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready + screen off notice (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready + screen off notice (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready + screen off notice (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready + screen off notice (Dark) > Content (auto-layout) > Notice",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 8,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready + screen off notice (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Ready + screen off notice (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Armed + launch failed (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Armed + launch failed (Dark) > Content (auto-layout) > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Armed + launch failed (Dark) > Content (auto-layout) > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Armed + launch failed (Dark) > Content (auto-layout) > Notice",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 8,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Armed + launch failed (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Armed + launch failed (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Armed + launch failed (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Armed + launch failed (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Active + notification unavailable (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Active + notification unavailable (Dark) > Content (auto-layout) > status-notice > ReadinessCard",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Active + notification unavailable (Dark) > Content (auto-layout) > status-notice > ReadinessCard > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 2,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Active + notification unavailable (Dark) > Content (auto-layout) > status-notice > Notice",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 8,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Error START_TIMEOUT (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Error START_TIMEOUT (Dark) > Content (auto-layout) > notice-action > Notice",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 8,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Error START_TIMEOUT (Dark) > Content (auto-layout) > notice-action > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Error START_TIMEOUT (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Error permission required (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Error permission required (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S06 / State - Error permission required (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S11 / Help (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 12,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > RadioRow > textStack",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "S00 / Language (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M01 / Unlimited preview (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M01 / Unlimited preview (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M01 / Unlimited preview (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / Purchase status (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / Restore (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / Restore (Dark) > Content (auto-layout) > Notice",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 8,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / Restore (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / Restore (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / Restore (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / State - Restore found (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / State - Restore found (Dark) > Content (auto-layout) > Notice",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 8,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / State - Restore found (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / State - Restore found (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M03 / State - Restore found (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase cancelled (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase verifying (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase success (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase error (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase unavailable (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase owned (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout)",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Primary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  },
+  {
+   "path": "M02 / State - Purchase restoreNotFound (Dark) > Content (auto-layout) > Button / Secondary",
+   "konteks": "grup",
+   "properti": "gap",
+   "nilai": 0,
+   "unit": "px"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "2",
+   "name": "01_Flows",
+   "type": "PAGE",
+   "x": 0,
+   "y": 0,
+   "width": 0,
+   "height": 0
+  },
+  {
+   "id": "3",
+   "name": "GARIS - Konektor alur",
+   "type": "GROUP",
+   "parent": "2",
+   "x": 440,
+   "y": 2150,
+   "width": 2760,
+   "height": 10405.5,
+   "role": "connector-group"
+  },
+  {
+   "id": "39",
+   "name": "COVER - SnugCall Hi-Fi",
+   "type": "FRAME",
+   "parent": "2",
+   "x": 40,
+   "y": 40,
+   "width": 1560,
+   "height": 326,
+   "role": "cover"
+  },
+  {
+   "id": "46",
+   "name": "Alur 1 - Onboarding",
+   "type": "SECTION",
+   "parent": "2",
+   "x": 40,
+   "y": 1640,
+   "width": 3560,
+   "height": 3118,
+   "role": "section"
+  },
+  {
+   "id": "48",
+   "name": "Splash / Brand moment (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 80,
+   "y": 1778,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 3,
+   "anak": [
+    {
+     "nama": "placeholder-rings (Lottie splash.dark)",
+     "tipe": "ellipse",
+     "x": 0,
+     "y": 220,
+     "w": 360,
+     "h": 360
+    },
+    {
+     "nama": "placeholder-rings (Lottie splash.dark)",
+     "tipe": "ellipse",
+     "x": 44,
+     "y": 264,
+     "w": 272,
+     "h": 272
+    },
+    {
+     "nama": "brand: splash-mark.png 200x200 (BrandMoment)",
+     "tipe": "rectangle",
+     "x": 80,
+     "y": 300,
+     "w": 200,
+     "h": 200
+    }
+   ]
+  },
+  {
+   "id": "52",
+   "name": "S01 / Welcome (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 600,
+   "y": 1778,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 4,
+   "anak": [
+    {
+     "nama": "Rect / surface 360x260",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 260
+    },
+    {
+     "nama": "placeholder-hero",
+     "tipe": "text",
+     "x": 24,
+     "y": 120,
+     "w": 312,
+     "h": 20,
+     "teks_len": 45,
+     "teks_sha8": "582ea15c"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 261,
+     "w": 312,
+     "h": 338
+    },
+    {
+     "nama": "Bantuan",
+     "tipe": "text",
+     "x": 200,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 7,
+     "teks_sha8": "70dbe1d8"
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "id": "78",
+   "name": "S02 / Overlay permission (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 1120,
+   "y": 1778,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 4,
+   "anak": [
+    {
+     "nama": "Rect / surface 360x260",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 260
+    },
+    {
+     "nama": "placeholder-hero",
+     "tipe": "text",
+     "x": 24,
+     "y": 120,
+     "w": 312,
+     "h": 20,
+     "teks_len": 48,
+     "teks_sha8": "da165be9"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 261,
+     "w": 312,
+     "h": 436
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "107",
+   "name": "S03 / Notification (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 1640,
+   "y": 1778,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 4,
+   "anak": [
+    {
+     "nama": "Rect / surface 360x260",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 260
+    },
+    {
+     "nama": "placeholder-hero",
+     "tipe": "text",
+     "x": 24,
+     "y": 120,
+     "w": 312,
+     "h": 20,
+     "teks_len": 50,
+     "teks_sha8": "6be63666"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 261,
+     "w": 312,
+     "h": 446
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "136",
+   "name": "S03B / Apps setup (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 2160,
+   "y": 1778,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 13,
+   "anak": [
+    {
+     "nama": "Rect / background 360x130",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 130
+    },
+    {
+     "nama": "placeholder-icon-WhatsApp",
+     "tipe": "rectangle",
+     "x": 34,
+     "y": 33,
+     "w": 64,
+     "h": 64
+    },
+    {
+     "nama": "W",
+     "tipe": "text",
+     "x": 34,
+     "y": 53,
+     "w": 64,
+     "h": 24,
+     "teks_len": 1,
+     "teks_sha8": "fcb5f40d"
+    },
+    {
+     "nama": "placeholder-icon-YouTube",
+     "tipe": "rectangle",
+     "x": 110,
+     "y": 33,
+     "w": 64,
+     "h": 64
+    },
+    {
+     "nama": "Y",
+     "tipe": "text",
+     "x": 110,
+     "y": 53,
+     "w": 64,
+     "h": 24,
+     "teks_len": 1,
+     "teks_sha8": "18f5384d"
+    },
+    {
+     "nama": "placeholder-icon-Google Meet",
+     "tipe": "rectangle",
+     "x": 186,
+     "y": 33,
+     "w": 64,
+     "h": 64
+    },
+    {
+     "nama": "G",
+     "tipe": "text",
+     "x": 186,
+     "y": 53,
+     "w": 64,
+     "h": 24,
+     "teks_len": 1,
+     "teks_sha8": "333e0a1e"
+    },
+    {
+     "nama": "placeholder-icon-Zoom",
+     "tipe": "rectangle",
+     "x": 262,
+     "y": 33,
+     "w": 64,
+     "h": 64
+    },
+    {
+     "nama": "Z",
+     "tipe": "text",
+     "x": 262,
+     "y": 53,
+     "w": 64,
+     "h": 24,
+     "teks_len": 1,
+     "teks_sha8": "bbeebd87"
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 131,
+     "w": 312,
+     "h": 550
+    },
+    {
+     "nama": "Divider / border 360x1",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 716,
+     "w": 360,
+     "h": 1
+    },
+    {
+     "nama": "Button / Primary",
+     "tipe": "instance",
+     "x": 24,
+     "y": 728,
+     "w": 312,
+     "h": 56
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "id": "191",
+   "name": "S04 / Practice (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 2680,
+   "y": 1778,
+   "width": 360,
+   "height": 1040,
+   "role": "screen",
+   "children_count": 8,
+   "anak": [
+    {
+     "nama": "PracticePhone (aset tetap, bukan UI SnugCall)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 250,
+     "w": 312,
+     "h": 676
+    },
+    {
+     "nama": "HoldPill",
+     "tipe": "instance",
+     "x": 31,
+     "y": 276,
+     "w": 298,
+     "h": 64
+    },
+    {
+     "nama": "Ketuk layarnya: sentuhan diblokir. Tahan kontrol 2 detik untuk membuka.",
+     "tipe": "text",
+     "x": 24,
+     "y": 938,
+     "w": 312,
+     "h": 40,
+     "teks_len": 71,
+     "teks_sha8": "c8173854"
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "LATIHAN",
+     "tipe": "text",
+     "x": 24,
+     "y": 64,
+     "w": 60,
+     "h": 15,
+     "teks_len": 7,
+     "teks_sha8": "172afede"
+    },
+    {
+     "nama": "Coba dulu sebelum panggilan",
+     "tipe": "text",
+     "x": 24,
+     "y": 92,
+     "w": 312,
+     "h": 66,
+     "teks_len": 27,
+     "teks_sha8": "9ab5a0d1"
+    },
+    {
+     "nama": "Sentuh area latihan untuk merasakan sentuhan yang diblokir, lalu",
+     "tipe": "text",
+     "x": 24,
+     "y": 168,
+     "w": 312,
+     "h": 72,
+     "teks_len": 100,
+     "teks_sha8": "19c8241f"
+    },
+    {
+     "nama": "Lewati latihan",
+     "tipe": "text",
+     "x": 24,
+     "y": 990,
+     "w": 312,
+     "h": 24,
+     "teks_len": 14,
+     "teks_sha8": "e4902224"
+    }
+   ]
+  },
+  {
+   "id": "210",
+   "name": "S02 / State - Returned without grant (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 1120,
+   "y": 2958,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 4,
+   "anak": [
+    {
+     "nama": "Rect / surface 360x260",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 260
+    },
+    {
+     "nama": "placeholder-hero",
+     "tipe": "text",
+     "x": 24,
+     "y": 120,
+     "w": 312,
+     "h": 20,
+     "teks_len": 48,
+     "teks_sha8": "da165be9"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 261,
+     "w": 312,
+     "h": 492
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "245",
+   "name": "S03B / State - No apps chosen (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 2160,
+   "y": 2958,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 5,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 131,
+     "w": 312,
+     "h": 550
+    },
+    {
+     "nama": "Rect / surface 360x130",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 130
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Divider / border 360x1",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 716,
+     "w": 360,
+     "h": 1
+    },
+    {
+     "nama": "Button / Secondary",
+     "tipe": "instance",
+     "x": 24,
+     "y": 728,
+     "w": 312,
+     "h": 48
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "292",
+   "name": "S03B / State - Empty list (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 2160,
+   "y": 3898,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 5,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 131,
+     "w": 312,
+     "h": 302
+    },
+    {
+     "nama": "Rect / surface 360x130",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 130
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Divider / border 360x1",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 716,
+     "w": 360,
+     "h": 1
+    },
+    {
+     "nama": "Button / Secondary",
+     "tipe": "instance",
+     "x": 24,
+     "y": 728,
+     "w": 312,
+     "h": 48
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "313",
+   "name": "S03B / State - Load failed (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 2680,
+   "y": 3898,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 5,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 131,
+     "w": 312,
+     "h": 294
+    },
+    {
+     "nama": "Rect / surface 360x130",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 130
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Divider / border 360x1",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 716,
+     "w": 360,
+     "h": 1
+    },
+    {
+     "nama": "Button / Secondary",
+     "tipe": "instance",
+     "x": 24,
+     "y": 728,
+     "w": 312,
+     "h": 48
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "338",
+   "name": "S04 / State - Practice Blocked toast (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 2680,
+   "y": 2958,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 4,
+   "anak": [
+    {
+     "nama": "PracticePhone (aset tetap, bukan UI SnugCall)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 60,
+     "w": 312,
+     "h": 676
+    },
+    {
+     "nama": "HoldPill",
+     "tipe": "instance",
+     "x": 31,
+     "y": 86,
+     "w": 298,
+     "h": 64
+    },
+    {
+     "nama": "Ketuk layarnya: sentuhan diblokir. Tahan kontrol 2 detik untuk membuka.",
+     "tipe": "text",
+     "x": 24,
+     "y": 748,
+     "w": 312,
+     "h": 40,
+     "teks_len": 71,
+     "teks_sha8": "c8173854"
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    }
+   ]
+  },
+  {
+   "id": "355",
+   "name": "S04 / State - Practice Done (Dark)",
+   "type": "FRAME",
+   "parent": "46",
+   "x": 3200,
+   "y": 1778,
+   "width": 360,
+   "height": 948,
+   "role": "screen",
+   "children_count": 6,
+   "anak": [
+    {
+     "nama": "PracticePhone (aset tetap, bukan UI SnugCall)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 60,
+     "w": 312,
+     "h": 676
+    },
+    {
+     "nama": "HoldPill",
+     "tipe": "instance",
+     "x": 31,
+     "y": 86,
+     "w": 298,
+     "h": 64
+    },
+    {
+     "nama": "Tahan kontrol 2 detik kapan pun kamu ingin sentuhan kembali.",
+     "tipe": "text",
+     "x": 24,
+     "y": 748,
+     "w": 312,
+     "h": 40,
+     "teks_len": 60,
+     "teks_sha8": "a23ca1db"
+    },
+    {
+     "nama": "Button / Primary",
+     "tipe": "instance",
+     "x": 24,
+     "y": 804,
+     "w": 312,
+     "h": 56
+    },
+    {
+     "nama": "Button / Secondary",
+     "tipe": "instance",
+     "x": 24,
+     "y": 872,
+     "w": 312,
+     "h": 48
+    },
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 20,
+     "y": 22,
+     "w": 140,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "378",
+   "name": "Alur 2 - Loop utama",
+   "type": "SECTION",
+   "parent": "2",
+   "x": 40,
+   "y": 5038,
+   "width": 3040,
+   "height": 3889,
+   "role": "section"
+  },
+  {
+   "id": "380",
+   "name": "S06 / Home ready (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 80,
+   "y": 5176,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 478
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "id": "407",
+   "name": "S06 / State - Ready tanpa pintasan (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 80,
+   "y": 6116,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 382
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "id": "429",
+   "name": "S07 / Armed (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 600,
+   "y": 6116,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 536
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "457",
+   "name": "S07 / State - Armed tanpa pintasan (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 1120,
+   "y": 6116,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 440
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "480",
+   "name": "S08 / Active in-app (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 1640,
+   "y": 6116,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 234
+    }
+   ]
+  },
+  {
+   "id": "497",
+   "name": "S08 / Overlay (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 1120,
+   "y": 5176,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 4,
+   "anak": [
+    {
+     "nama": "Ellipse / 566C65 120x120",
+     "tipe": "ellipse",
+     "x": 120,
+     "y": 270,
+     "w": 120,
+     "h": 120
+    },
+    {
+     "nama": "Rect / 3C514B 280x220",
+     "tipe": "rectangle",
+     "x": 40,
+     "y": 420,
+     "w": 280,
+     "h": 220
+    },
+    {
+     "nama": "HoldPill",
+     "tipe": "instance",
+     "x": 8,
+     "y": 16,
+     "w": 298,
+     "h": 64
+    },
+    {
+     "nama": "figma-annotation",
+     "tipe": "text",
+     "x": 24,
+     "y": 748,
+     "w": 312,
+     "h": 20,
+     "teks_len": 51,
+     "teks_sha8": "3ca0b91b"
+    }
+   ]
+  },
+  {
+   "id": "503",
+   "name": "S08 / Overlay siaga (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 600,
+   "y": 5176,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 4,
+   "anak": [
+    {
+     "nama": "Ellipse / 566C65 120x120",
+     "tipe": "ellipse",
+     "x": 120,
+     "y": 270,
+     "w": 120,
+     "h": 120
+    },
+    {
+     "nama": "Rect / 3C514B 280x220",
+     "tipe": "rectangle",
+     "x": 40,
+     "y": 420,
+     "w": 280,
+     "h": 220
+    },
+    {
+     "nama": "HoldPill",
+     "tipe": "instance",
+     "x": 8,
+     "y": 16,
+     "w": 182,
+     "h": 64
+    },
+    {
+     "nama": "figma-annotation",
+     "tipe": "text",
+     "x": 24,
+     "y": 748,
+     "w": 312,
+     "h": 20,
+     "teks_len": 51,
+     "teks_sha8": "3ca0b91b"
+    }
+   ]
+  },
+  {
+   "id": "509",
+   "name": "S09 / Stopped (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 1640,
+   "y": 5176,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 358
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "532",
+   "name": "S10 / Failed (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 2160,
+   "y": 5176,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 258
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "549",
+   "name": "S06 / State - Loading (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 80,
+   "y": 7056,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 92
+    }
+   ]
+  },
+  {
+   "id": "560",
+   "name": "S06 / State - Unavailable (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 600,
+   "y": 7056,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 292
+    },
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "577",
+   "name": "S06 / State - Stale (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 1120,
+   "y": 7056,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 316
+    },
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "594",
+   "name": "S06 / State - Activating (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 1640,
+   "y": 7056,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 234
+    },
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "id": "611",
+   "name": "S06 / State - Stopping (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 2160,
+   "y": 7056,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 234
+    },
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "id": "628",
+   "name": "S06 / State - Preparing (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 2680,
+   "y": 7056,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 382
+    },
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "id": "652",
+   "name": "S06 / State - Needs permission (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 80,
+   "y": 7996,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 382
+    },
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "id": "674",
+   "name": "S06 / State - Needs practice (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 600,
+   "y": 7996,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 382
+    },
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "id": "696",
+   "name": "S06 / State - Ready + screen off notice (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 1120,
+   "y": 7996,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 554
+    },
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "id": "729",
+   "name": "S06 / State - Armed + launch failed (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 1640,
+   "y": 7996,
+   "width": 360,
+   "height": 871,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 772
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "768",
+   "name": "S06 / State - Active + notification unavailable (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 2160,
+   "y": 6116,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 328
+    }
+   ]
+  },
+  {
+   "id": "791",
+   "name": "S06 / State - Error START_TIMEOUT (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 2160,
+   "y": 7996,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 348
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "814",
+   "name": "S06 / State - Error permission required (Dark)",
+   "type": "FRAME",
+   "parent": "378",
+   "x": 2680,
+   "y": 7996,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "AppHeader",
+     "tipe": "group",
+     "x": 24,
+     "y": 18,
+     "w": 312,
+     "h": 36
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 268
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "831",
+   "name": "Alur 3 - Bantuan",
+   "type": "SECTION",
+   "parent": "2",
+   "x": 40,
+   "y": 9207,
+   "width": 960,
+   "height": 2544,
+   "role": "section"
+  },
+  {
+   "id": "833",
+   "name": "S11 / Help (Dark)",
+   "type": "FRAME",
+   "parent": "831",
+   "x": 80,
+   "y": 9345,
+   "width": 360,
+   "height": 2346,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 2258
+    }
+   ]
+  },
+  {
+   "id": "947",
+   "name": "S00 / Language (Dark)",
+   "type": "FRAME",
+   "parent": "831",
+   "x": 600,
+   "y": 9345,
+   "width": 360,
+   "height": 910,
+   "role": "screen",
+   "children_count": 7,
+   "anak": [
+    {
+     "nama": "Rect / surface 360x150",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 0,
+     "w": 360,
+     "h": 150
+    },
+    {
+     "nama": "Rect / action 103x59",
+     "tipe": "rectangle",
+     "x": 79,
+     "y": 10,
+     "w": 103,
+     "h": 59
+    },
+    {
+     "nama": "Halo",
+     "tipe": "text",
+     "x": 79,
+     "y": 24,
+     "w": 103,
+     "h": 31,
+     "teks_len": 4,
+     "teks_sha8": "4e86512d"
+    },
+    {
+     "nama": "Rect / surfaceSoft 248x59",
+     "tipe": "rectangle",
+     "x": 33,
+     "y": 81,
+     "w": 248,
+     "h": 59
+    },
+    {
+     "nama": "Selamat datang",
+     "tipe": "text",
+     "x": 33,
+     "y": 95,
+     "w": 248,
+     "h": 31,
+     "teks_len": 14,
+     "teks_sha8": "5d8d44d3"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 151,
+     "w": 312,
+     "h": 728
+    },
+    {
+     "nama": "Divider / border 360x1",
+     "tipe": "rectangle",
+     "x": 0,
+     "y": 826,
+     "w": 360,
+     "h": 1
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "id": "1036",
+   "name": "Alur 4 - Pratinjau Unlimited",
+   "type": "SECTION",
+   "parent": "2",
+   "x": 40,
+   "y": 12031,
+   "width": 4600,
+   "height": 2702,
+   "role": "section"
+  },
+  {
+   "id": "1038",
+   "name": "M01 / Unlimited preview (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 80,
+   "y": 12149,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 442
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1056",
+   "name": "M02 / Purchase status (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 600,
+   "y": 12149,
+   "width": 360,
+   "height": 1180,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 1008
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1102",
+   "name": "M03 / Restore (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 1120,
+   "y": 12149,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 458
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1125",
+   "name": "M03 / State - Restore found (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 1640,
+   "y": 12149,
+   "width": 360,
+   "height": 800,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 458
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1148",
+   "name": "M02 / State - Purchase cancelled (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 600,
+   "y": 13469,
+   "width": 360,
+   "height": 1180,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 1008
+    }
+   ],
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   },
+   "ctas": [
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1194",
+   "name": "M02 / State - Purchase verifying (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 1120,
+   "y": 13469,
+   "width": 360,
+   "height": 1180,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 1008
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1240",
+   "name": "M02 / State - Purchase success (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 1640,
+   "y": 13469,
+   "width": 360,
+   "height": 1204,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 1032
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1286",
+   "name": "M02 / State - Purchase error (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 2160,
+   "y": 13469,
+   "width": 360,
+   "height": 1204,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 1032
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1332",
+   "name": "M02 / State - Purchase unavailable (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 2680,
+   "y": 13469,
+   "width": 360,
+   "height": 1180,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 1008
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1378",
+   "name": "M02 / State - Purchase owned (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 3200,
+   "y": 13469,
+   "width": 360,
+   "height": 1204,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 1032
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1424",
+   "name": "M02 / State - Purchase restoreFound (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 3720,
+   "y": 13469,
+   "width": 360,
+   "height": 1180,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 1008
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1470",
+   "name": "M02 / State - Purchase restoreNotFound (Dark)",
+   "type": "FRAME",
+   "parent": "1036",
+   "x": 4240,
+   "y": 13469,
+   "width": 360,
+   "height": 1204,
+   "role": "screen",
+   "children_count": 2,
+   "anak": [
+    {
+     "nama": "‹ Kembali",
+     "tipe": "text",
+     "x": 24,
+     "y": 26,
+     "w": 160,
+     "h": 20,
+     "teks_len": 9,
+     "teks_sha8": "221d86fd"
+    },
+    {
+     "nama": "Content (auto-layout)",
+     "tipe": "frame",
+     "x": 24,
+     "y": 65,
+     "w": 312,
+     "h": 1032
+    }
+   ],
+   "cta": {
+    "kind": "Secondary",
+    "w": 312,
+    "h": 48
+   },
+   "ctas": [
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    },
+    {
+     "kind": "Primary",
+     "w": 312,
+     "h": 56
+    },
+    {
+     "kind": "Secondary",
+     "w": 312,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "id": "1516",
+   "name": "GARIS - Legenda alur",
+   "type": "FRAME",
+   "parent": "2",
+   "x": 1760,
+   "y": 506,
+   "width": 400,
+   "height": 274,
+   "role": "legend"
+  },
+  {
+   "id": "1528",
+   "name": "FLOW MAP - Bedah Alur SnugCall",
+   "type": "FRAME",
+   "parent": "2",
+   "x": 40,
+   "y": 506,
+   "width": 1560,
+   "height": 854,
+   "role": "flowmap"
+  }
+ ],
+ "meta": {
+  "pembangkit": "tools/dump_dari_convert.py",
+  "sha256_masukan": "b729a5261419488124a9efe03c74aa94b30653d3167aa1c367b7bdf279af5dd9",
+  "nama_berkas_masukan": "kerja.json",
+  "sumber": "figcraft-cli 0.18.1 convert kerja.fig kerja.json (salinan SnugCall.fig sha256 1f9332c2...)",
+  "ekspektasi_sumber": "turunan",
+  "dilewati_tipe": {
+   "text": 4
+  },
+  "batas": [
+   "konektor tidak dibawa",
+   "CTA CUSTOM tidak diturunkan",
+   "observasi hanya gap auto-layout (konteks grup)"
+  ]
+ }
+}

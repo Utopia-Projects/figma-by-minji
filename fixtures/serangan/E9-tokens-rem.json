@@ -1,0 +1,34 @@
+{
+ "alias": {
+  "spacing.cardInset": "spacing.cardPadding",
+  "spacing.gutter": "spacing.pagePadding"
+ },
+ "keterangan": "Fixture token terisi buat audit token (tools/token_audit.py). Nilai diambil dari pola nyata SnugCall: pagePadding 24 dan gap grup sehat 30 tercatat di audit FigCraft 16 Nov 2026 (~/workspace/minji/figcraft-artcraft/audit-perbaikan-snugcall-2026-11-16.md). Ini fixture yang bisa dibagikan, bukan berkas token produk SnugCall.",
+ "satuan": {
+  "akar_rem_px": 16,
+  "aturan": "Semua nilai dibandingkan dalam px. rem dikali akar_rem_px. dp dianggap 1:1 terhadap px buat fixture ini. Toleransi pecahan: 0.5 px (pembulatan baca alat).",
+  "dp_ke_px": 1
+ },
+ "token": {
+  "spacing.cardPadding": {
+   "nilai": 16,
+   "peran": "padding dalam kartu",
+   "unit": "px"
+  },
+  "spacing.groupGap": {
+   "nilai": 30,
+   "peran": "jarak antar grup besar dalam layar",
+   "unit": "px"
+  },
+  "spacing.itemGap": {
+   "nilai": 12,
+   "peran": "jarak antar anak dalam satu grup",
+   "unit": "px"
+  },
+  "spacing.pagePadding": {
+   "nilai": 1.5,
+   "unit": "rem",
+   "peran": "padding tepi layar"
+  }
+ }
+}

@@ -53,25 +53,69 @@ gagal karena plan, kapasitas ini tetap TERDOKUMENTASI di level API tapi terkunci
 
 ## Snippet: setter idempoten + audit baca-balik
 
-SYARAT BUKTI (temuan roast 12, putaran perbaikan Desember 2026): DESC
-di bawah TIDAK boleh lagi berupa literal yang diketik di skrip. Ia
-wajib dibangun dari artefak kelulusan build yang sedang distempel
-(manifest paket gerbang atau log audit build itu), dan setter wajib
-MENOLAK berjalan bila bukti itu tidak ada, tidak lengkap, atau
-bertanggal lebih lama dari build yang dibuka. Literal v9.7 di contoh
-ini adalah contoh isi dari build 7 Nov 2026, bukan nilai bawaan.
-Bacaan balik juga wajib membandingkan ISI description, bukan cuma
-tipe status: stempel dengan description basi terhitung belum siap.
-Sampai syarat ini dipenuhi di sesi build, snippet ini berstatus
-terdokumentasi, bukan siap handoff.
+SYARAT BUKTI (temuan roast 12), kini DIIMPLEMENTASIKAN di kode di bawah:
+DESC dibangun oleh `buildDesc(BUKTI, build)` dari artefak kelulusan build
+yang distempel (isi manifest paket gerbang: putusan, id_bangun, builder,
+tanggal, cta, wiring). `buildDesc` MENOLAK (melempar) bila BUKTI tidak ada,
+tidak lengkap, putusannya bukan LOLOS, atau bertanggal lebih lama dari
+build yang dibuka. Bacaan balik menghitung siap hanya bila ISI description
+sama dengan DESC (stempel dengan description basi dihitung basi, bukan
+siap). Logika murni ini diuji dengan mock Node di repo
+(tests/dev-status-mock.test.js). Yang BELUM diuji: perilaku `frame.devStatus`
+di Figma sungguhan, jadi status berkas ini tetap terdokumentasi, bukan
+siap handoff.
 
 Pola plugin sekali-jalan yang sama seperti patcher styles / export pipeline. `SCREENS`
 memakai pola nama audit CTA (tambah `Splash`, pelajaran probe 7 Nov 2026).
 
 ```js
-// dev-status-stamp.js: menandai 57 frame layar READY_FOR_DEV + audit baca-balik.
+// dev-status-stamp.js: menandai frame layar READY_FOR_DEV + audit baca-balik.
 // JALANKAN HANYA sesudah verdict Dany per alur. Idempoten: set nilai sama = tanpa perubahan.
-const SCREEN_RE = /^(S\d{2}[A-Z]?|M\d{2}|Splash)\b/;
+const SCREEN_RE = /^([SM]\d{2}[A-Z]?|Splash)\b/;
+
+// Isi dari manifest.json paket gerbang build ini (JANGAN diketik dari ingatan).
+// Contoh bentuk: { putusan: "LOLOS", id_bangun: "cb8631ac...", builder: "v9.8",
+//   tanggal: "2026-12-02", cta: "150/0", wiring: "25/25" }
+const BUKTI = null;
+const BUILD_DIBUKA = { tanggal: "2026-12-02" }; // tanggal build yang sedang distempel
+
+function buildDesc(bukti, build) {
+  if (!bukti || typeof bukti !== "object") throw new Error("devStatus ditolak: BUKTI tidak ada");
+  for (const k of ["putusan", "id_bangun", "builder", "tanggal", "cta", "wiring"]) {
+    if (typeof bukti[k] !== "string" || !bukti[k]) throw new Error("devStatus ditolak: BUKTI tidak lengkap: " + k);
+  }
+  if (bukti.putusan !== "LOLOS") throw new Error("devStatus ditolak: putusan gerbang bukan LOLOS");
+  const tb = Date.parse(bukti.tanggal), tr = Date.parse(build && build.tanggal);
+  if (isNaN(tb) || isNaN(tr)) throw new Error("devStatus ditolak: tanggal bukti atau build tidak terbaca");
+  if (tb < tr) throw new Error("devStatus ditolak: BUKTI basi (lebih lama dari build yang dibuka)");
+  return "Siap implementasi: builder " + bukti.builder + ", bangun " + bukti.id_bangun.slice(0, 8)
+    + ", audit CTA " + bukti.cta + ", wiring " + bukti.wiring + " (" + bukti.tanggal + ")";
+}
+
+function stampAll(frames, desc) {
+  let stamped = 0, already = 0, failed = 0;
+  for (const frame of frames) {
+    try {
+      const cur = frame.devStatus;
+      if (cur && cur.type === "READY_FOR_DEV" && cur.description === desc) { already++; continue; }
+      frame.devStatus = { type: "READY_FOR_DEV", description: desc };
+      stamped++;
+    } catch (e) { failed++; }
+  }
+  return { stamped, already, failed };
+}
+
+// Baca balik dari nilai yang TERBACA. Siap hanya bila tipe DAN isi description cocok.
+function readbackAll(frames, desc) {
+  let ready = 0, stale = 0;
+  for (const frame of frames) {
+    const cur = frame.devStatus;
+    if (cur && cur.type === "READY_FOR_DEV") {
+      if (cur.description === desc) ready++; else stale++;
+    }
+  }
+  return { ready, stale };
+}
 
 function screenFrames() {
   const page = figma.root.findOne(n => n.type === "PAGE" && n.name === "01_Flows");
@@ -88,28 +132,13 @@ function screenFrames() {
 
 async function main() {
   await figma.loadAllPagesAsync(); // no-op di manifest saat ini; jaring pengaman (lihat Efisiensi #8)
+  const DESC = buildDesc(BUKTI, BUILD_DIBUKA); // melempar bila bukti tidak sah: tidak ada yang distempel
   const screens = screenFrames();
-  const DESC = "Siap implementasi: builder v9.7, audit CTA 150/0, wiring 25/25 (7 Nov 2026)";
-  let stamped = 0, already = 0, failed = 0;
-  for (const { frame } of screens) {
-    try {
-      const cur = frame.devStatus;
-      if (cur && cur.type === "READY_FOR_DEV" && cur.description === DESC) { already++; continue; }
-      frame.devStatus = { type: "READY_FOR_DEV", description: DESC };
-      stamped++;
-    } catch (e) { failed++; }
-  }
-  // Audit baca-balik: hitung dari nilai yang TERBACA, bukan dari yang ditulis.
-  const bySection = {};
-  let ready = 0;
-  for (const { frame, section } of screenFrames()) {
-    const ok = frame.devStatus && frame.devStatus.type === "READY_FOR_DEV";
-    if (ok) { ready++; bySection[section] = (bySection[section] || 0) + 1; }
-  }
-  const lines = Object.entries(bySection).map(([s, n]) => `${s}=${n}`).join(" ");
+  const r = stampAll(screens.map(s => s.frame), DESC);
+  const rb = readbackAll(screenFrames().map(s => s.frame), DESC);
   figma.notify(
-    `DEVSTATUS: frames=${screens.length} stamped=${stamped} already=${already} failed=${failed} | ` +
-    `READBACK ready=${ready}/57 ${lines}`,
+    `DEVSTATUS: frames=${screens.length} stamped=${r.stamped} already=${r.already} failed=${r.failed} | ` +
+    `READBACK ready=${rb.ready}/${screens.length} stale=${rb.stale}`,
     { timeout: 15000 }
   );
   figma.closePlugin();

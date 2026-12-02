@@ -20,18 +20,29 @@ dieksekusi:
   menggagalkan gerbang.
 - Nilai negatif adalah deviasi.
 - Pengecualian hanya berlaku bila tertulis di pemetaan dengan path,
-  properti, alasan, dan cakupan (dipakai: true). Alasan bebas di luar
-  pemetaan tidak meluluskan apa pun.
+  properti, alasan non-kosong, dan cakupan {min_px, max_px} (dipakai: true).
+  Nilai di luar cakupan tetap deviasi. Pengecualian yang dipakai tetapi
+  tidak lengkap membuat audit berhenti dengan kode 2 (bukan lolos diam).
+  Alasan bebas di luar pemetaan tidak meluluskan apa pun.
+- Satuan pada berkas token dihormati: nilai token berunit rem atau dp
+  dikonversi seperti observasi (token "unit" default px).
+- Observasi kosong atau tidak ada bukan lolos: kode 2. Audit tanpa data
+  tidak membuktikan apa pun.
 - Tiap deviasi mencatat path dan id saat inspeksi, properti, nilai dan
   satuan aktual, serta nama dan nilai token yang diwajibkan.
 
-Kode keluar: 0 bersih, 1 ada deviasi atau temuan terbuka, 2 skema asing.
+Kode keluar: 0 bersih, 1 ada deviasi atau temuan terbuka, 2 kesalahan
+masukan (skema asing, observasi kosong, pengecualian tidak sah).
 """
 import argparse
 import json
 import sys
+from pathlib import Path
 
-FORMAT = "figcraft-node-dump/1"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dumplib as L  # noqa: E402
+
+FORMAT = L.FORMAT
 TOL = 0.5
 
 
@@ -66,7 +77,12 @@ def main():
 
     tokens = {}
     for name, spec in (tokens_doc.get("token") or {}).items():
-        tokens[name] = float(spec["nilai"])
+        px_val = to_px(spec["nilai"], spec.get("unit", "px"), tokens_doc)
+        if px_val is None:
+            print(json.dumps({"putusan": "KESALAHAN",
+                              "alasan": f"satuan token tidak dikenal pada {name}: {spec.get('unit')}"}))
+            return 2
+        tokens[name] = px_val
     for alias, target in (tokens_doc.get("alias") or {}).items():
         if target in tokens:
             tokens[alias] = tokens[target]
@@ -76,12 +92,31 @@ def main():
 
     rules = mapping.get("pemetaan") or []
     exceptions = [e for e in (mapping.get("pengecualian") or []) if e.get("dipakai")]
+    for i, e in enumerate(exceptions):
+        cak = e.get("cakupan")
+        bad = None
+        if not (isinstance(e.get("path"), str) and e["path"] and isinstance(e.get("properti"), str) and e["properti"]):
+            bad = "path dan properti wajib non-kosong"
+        elif not (isinstance(e.get("alasan"), str) and e["alasan"].strip()):
+            bad = "alasan wajib non-kosong"
+        elif not (isinstance(cak, dict) and all(isinstance(cak.get(k), (int, float)) and not isinstance(cak.get(k), bool)
+                                                for k in ("min_px", "max_px")) and cak["min_px"] <= cak["max_px"]):
+            bad = "cakupan wajib {min_px, max_px} numerik dengan min <= max"
+        if bad:
+            print(json.dumps({"putusan": "KESALAHAN",
+                              "alasan": f"pengecualian #{i} tidak sah: {bad}"}, ensure_ascii=False))
+            return 2
+    observations = doc.get("observasi_spacing")
+    if not isinstance(observations, list) or not observations:
+        print(json.dumps({"putusan": "KESALAHAN",
+                          "alasan": "observasi_spacing kosong atau tidak ada; audit tanpa data tidak sah"}))
+        return 2
 
     deviations = []
     open_findings = []
     applied_exc = []
     checked = 0
-    for obs in doc.get("observasi_spacing") or []:
+    for obs in observations:
         checked += 1
         path, prop = obs["path"], obs["properti"]
         raw = obs["nilai"]
@@ -110,11 +145,13 @@ def main():
             continue
         if abs(px - required_val) <= TOL:
             continue
-        if exc is not None:
+        if exc is not None and exc["cakupan"]["min_px"] <= px <= exc["cakupan"]["max_px"]:
             applied_exc.append({"path": path, "properti": prop,
-                                "alasan": exc.get("alasan", ""), "nilai": raw})
+                                "alasan": exc["alasan"], "nilai": raw})
             continue
-        same_value_others = [n for n in by_value.get(px, []) if n != required_name]
+        same_value_others = sorted(n for val, names in by_value.items()
+                                   if abs(val - px) <= TOL
+                                   for n in names if n != required_name)
         deviations.append({
             "path": path, "properti": prop,
             "nilai_aktual": raw, "satuan": obs.get("unit", "px"),

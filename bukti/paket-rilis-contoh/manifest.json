@@ -1,18 +1,18 @@
 {
- "id_bangun": "cb8631ac363fe837050b6a829a115d631e9cbff397cfe621974ae96a71b9680d",
+ "id_bangun": "30b9cca8e60756cf223f70c8b10944168d4e8d40e8dd6e950f63ea04fc79ff20",
  "masukan_sha256": {
   "sebelum": "ffe93ea43ca5542d8197daa8908c9afd1029a332ed09b0c630045460f7c1268f",
   "sesudah": "f9f365d97e36c00ba4c2a92d47c4403dfd38f22dd92b8d039589a044b502432b",
   "token": "cddf8987c422e71088df2a6f4f496a702d76daac4d35d72e7607f49e2afac0a6",
-  "pemetaan": "632511dc41c0428c3f38bacedd70ba5ee9d4cc509e2f848180a34a1a28147815"
+  "pemetaan": "30e22b73995637ceb7c1c3ebde396faeedded5b424828752aec21fe9ecfa9d12"
  },
  "alat": {
-  "python": "3.12.3",
-  "census.py": "8108c20de6dd30ca5609abe0db2ea1af7e3768eec25cdc0286f75085dd322356",
-  "cta_check.py": "574580b5f4f0800e92058957a398f2c1ccbaa13a46dc1a0d22556b842a7318a4",
-  "token_audit.py": "b9531087d1224b55bdc33b74939c2b6692901f2d7cdc9a8565d716185d96e4ba",
-  "gate.py": "04fa35df79a4773f09f1a64a0eeeb9fe43330035fca0649bb7cd82ec0fe4bd2e",
-  "figcraft_cli": "tidak dijalankan di lingkungan ini; lihat docs/konversi-fig-ke-json.md"
+  "python": "3.9.6",
+  "census.py": "074f690967e634ab0cbb3d6bf589e582108cc0b07f1a5da7be7a1692249b8a6b",
+  "cta_check.py": "3a870d93c2e481a8362d06ddc70d4a50b9c0c454ef67f0f7da563a7bd5b7dc9d",
+  "token_audit.py": "03232e4ddfe0cb2edea1255ae211c87a8ba88e83febfc8b6f7bdcfda4e4d1581",
+  "dumplib.py": "2dce60cccb894b5641b9f6fcf669829647e05faf67a0ad4624f4273cbc277a33",
+  "gate.py": "ca7f6017efd1ce42d85b67083424c78ee1bf8c7f0232f6538868da7e1061dd2f"
  },
  "cek": {
   "sensus_sebelum": {
@@ -21,7 +21,9 @@
   },
   "sensus_sesudah": {
    "kode_keluar": 0,
-   "putusan": "LOLOS"
+   "putusan": "LOLOS",
+   "pelanggaran": [],
+   "alasan": null
   },
   "token_sebelum": {
    "kode_keluar": 1,
@@ -29,12 +31,20 @@
   },
   "token_sesudah": {
    "kode_keluar": 0,
-   "hasil": "LOLOS"
+   "hasil": "LOLOS",
+   "jenis_deviasi": [],
+   "alasan": null
   },
   "cta_sesudah": {
    "kode_keluar": 0,
    "hasil": "LOLOS"
   }
+ },
+ "lingkup": {
+  "hilang": [],
+  "baru": [],
+  "interior_berubah": [],
+  "masalah": []
  },
  "diff_per_node": [
   {
@@ -122,5 +132,6 @@
   }
  ],
  "skala_render": 0.45,
+ "alasan_gagal": [],
  "putusan": "LOLOS"
 }

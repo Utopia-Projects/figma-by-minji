@@ -1,0 +1,43 @@
+{
+ "pemetaan": [
+  {
+   "konteks": "layar",
+   "properti": "paddingLeft",
+   "token": "spacing.pagePadding"
+  },
+  {
+   "konteks": "layar",
+   "properti": "paddingRight",
+   "token": "spacing.pagePadding"
+  },
+  {
+   "konteks": "layar",
+   "properti": "paddingTop",
+   "token": "spacing.pagePadding"
+  },
+  {
+   "konteks": "kartu",
+   "properti": "cardPadding",
+   "token": "spacing.cardPadding"
+  },
+  {
+   "konteks": "grup",
+   "properti": "gap",
+   "token": "spacing.itemGap"
+  },
+  {
+   "konteks": "layar",
+   "properti": "groupGap",
+   "token": "spacing.groupGap"
+  }
+ ],
+ "pengecualian": [
+  {
+   "path": "S01 / Sambutan",
+   "properti": "paddingLeft",
+   "dipakai": true,
+   "alasan": "",
+   "nilai": 0
+  }
+ ]
+}

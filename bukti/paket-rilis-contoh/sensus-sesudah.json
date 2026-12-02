@@ -3,11 +3,13 @@
  "halaman": "01_Flows",
  "cakupan": {
   "layar": 5,
-  "layar_tersembunyi_dikecualikan": 0,
+  "layar_tersembunyi_termasuk": 0,
   "section": 2,
   "overlay": 0
  },
  "pengecualian_terpakai": [],
+ "pengecualian_dalam_dump_diabaikan": 0,
+ "pengecualian_tidak_berlaku_di_dump_ini": [],
  "pelanggaran": [],
  "putusan": "LOLOS"
 }

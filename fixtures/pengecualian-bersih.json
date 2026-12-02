@@ -1,0 +1,11 @@
+{
+ "keterangan": "Pengecualian irisan buat fixtures/halaman-bersih.json. Berkas terpisah dari dump: pihak yang diaudit tidak boleh memberi dirinya pengecualian. Sah hanya bila salah satu pasangan ber-role overlay.",
+ "irisan": [
+  {
+   "a": "S02 / Beranda",
+   "alasan": "Tooltip bantuan memang duduk di atas layar induknya dan tidak menyentuh layar lain.",
+   "b": "S02 Overlay / Tooltip bantuan",
+   "max_overlap_ratio": 1.0
+  }
+ ]
+}

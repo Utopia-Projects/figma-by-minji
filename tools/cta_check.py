@@ -23,16 +23,22 @@ Cakupan dibandingkan ke "expected" pada dump (total layar dan per alur).
 Baseline SnugCall berversi: Alur 1 = 13 frame sebelum Splash Dark masuk,
 14 sesudahnya; total file 57. Angka baseline wajib menyebut versinya.
 
+Field "cta" (satu objek) atau "ctas" (daftar) per layar; semua diperiksa.
+"expected" wajib ada (cakupan tidak boleh tak terkunci).
+
 Kode keluar: 0 cocok dan tanpa deviasi, 1 ada deviasi atau cakupan tidak
-cocok, 2 skema asing.
+cocok, 2 skema asing atau expected hilang.
 """
 import argparse
 import json
-import re
 import sys
+from pathlib import Path
 
-FORMAT = "figcraft-node-dump/1"
-SCREEN_RE = re.compile(r"^([SM]\d{2}[A-Z]?|Splash)\b")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dumplib as L  # noqa: E402
+
+FORMAT = L.FORMAT
+SCREEN_RE = L.SCREEN_RE
 
 
 def main():
@@ -49,6 +55,10 @@ def main():
         print(json.dumps({"putusan": "KESALAHAN", "alasan": "skema asing atau dump kosong"}))
         return 2
 
+    expected = doc.get("expected")
+    if not isinstance(expected, dict) or not isinstance(expected.get("screens"), int):
+        print(json.dumps({"putusan": "KESALAHAN", "alasan": "expected.screens wajib ada"}))
+        return 2
     by_id = {n["id"]: n for n in doc["nodes"]}
 
     def flow_of(node):
@@ -68,23 +78,21 @@ def main():
     for f in frames:
         flow = flow_of(f)
         per_flow[flow] = per_flow.get(flow, 0) + 1
-        cta = f.get("cta")
-        if not cta:
-            continue
-        total_cta += 1
-        flags = []
-        if cta.get("w") != 312:
-            flags.append(f"D1-w:{cta.get('w')}")
-        if cta.get("kind") == "Primary" and cta.get("h") != 56:
-            flags.append(f"D3-h:{cta.get('h')}")
-        if cta.get("kind") == "Secondary" and cta.get("h") != 48:
-            flags.append(f"D3-h:{cta.get('h')}")
-        if cta.get("kind") == "CUSTOM":
-            flags.append("D4-custom")
-        if flags:
-            deviations.append({"frame": f["name"], "alur": flow, "tanda": flags})
+        ctas = f.get("ctas") or ([f["cta"]] if f.get("cta") else [])
+        for cta in ctas:
+            total_cta += 1
+            flags = []
+            if cta.get("w") != 312:
+                flags.append(f"D1-w:{cta.get('w')}")
+            if cta.get("kind") == "Primary" and cta.get("h") != 56:
+                flags.append(f"D3-h:{cta.get('h')}")
+            if cta.get("kind") == "Secondary" and cta.get("h") != 48:
+                flags.append(f"D3-h:{cta.get('h')}")
+            if cta.get("kind") == "CUSTOM":
+                flags.append("D4-custom")
+            if flags:
+                deviations.append({"frame": f["name"], "alur": flow, "tanda": flags})
 
-    expected = doc.get("expected") or {}
     problems = []
     if expected.get("screens") is not None and expected["screens"] != len(frames):
         problems.append(

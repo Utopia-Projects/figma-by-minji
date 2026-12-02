@@ -16,6 +16,7 @@ yang baru saja diperbaiki.
 | Styles SnugCall | 44 style / 1005 teks / 1003 nempel | audit v9.6 sampai v9.8 | masih aktif sebagai laporan praktik |
 | Sensus halaman SnugCall | 1.499 lalu 1.530 node pada dua putaran berbeda | Nov 2026 | dua putaran, bukan angka yang dirata-ratakan; tercatat di playbook kuota |
 | Info berkas SnugCall hasil FigCraft | 2.369 node / 45 styles / 15 variables / 2 images | 16 Nov 2026 | masih aktif sebagai laporan praktik (docs/konversi-fig-ke-json.md) |
+| Info berkas SnugCall.fig hari ini | 2.577 node / 45 styles / 15 variables / 2 images; 01_Flows 1.536 node, 48 layar, 139 CTA tercatat pada dump | `figcraft-cli info` dan pembangkit, 2 Des 2026 (sha256 berkas 1f9332c2...) | angka hasil jalan; berkas sudah berbeda dari yang diaudit 16 Nov |
 
 Aturan: angka baseline selalu disebut dengan build atau tanggalnya.
 Mengutip angka tanpa versi dianggap cacat dokumentasi.

@@ -13,8 +13,8 @@
    "nilai_token_wajib": 24.0,
    "jenis": "peran-keliru",
    "nilai_sama_dengan_token_lain": [
-    "spacing.cardPadding",
-    "spacing.cardInset"
+    "spacing.cardInset",
+    "spacing.cardPadding"
    ]
   },
   {

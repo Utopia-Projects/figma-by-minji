@@ -77,3 +77,19 @@ Aturan permanen yang lahir dari kasus ini:
   Angka 13 dan 14 bukan konflik; keduanya benar pada build yang
   berbeda, dan mencampurnya tanpa versi adalah cacat dokumentasi
   (temuan roast 11).
+
+## Suite serangan permanen (putaran perbaikan audit Sonnet)
+
+Audit independen Sonnet menemukan jalan pintas yang kasus di atas belum
+menutup. Semuanya kini menjadi fixture di fixtures/serangan/ dengan
+spesifikasi di fixtures/serangan/spesifikasi.json, dijalankan tests/run_tests.py:
+setiap kasus negatif WAJIB ditolak gate dengan alasan yang benar, setiap
+kontrol positif WAJIB lolos. Kasus: pengecualian ditulis di dalam dump (S2)
+dan pengecualian eksternal untuk layar biasa (S2b); celah 10 px pada susunan
+bertangga (E1), sudut bersentuhan (E1c), layar beda parent (E7); nol layar
+tanpa expected (E2); layar liar berperan overlay (E3); layar tersembunyi yang
+menimpa (E4); observasi token kosong atau tidak ada (E5, E5b); section
+menimpa section (E6); pengecualian token tanpa alasan dan cakupan (E8); layar
+tanpa role (E10, E10b); cakupan menyusut 57 ke 4 dan 4 ke 3; catatan basi;
+interior layar berubah. E9 (token berunit rem) adalah kontrol positif.
+Fixture ini spesifikasi perilaku: jangan dilemahkan; ubah alatnya.

@@ -1,0 +1,282 @@
+{
+ "keterangan": "Spesifikasi perilaku gerbang. Tiap kasus negatif WAJIB ditolak gate (kode 1) DAN alasannya memuat semua string di harus_memuat (ditolak karena alasan yang benar). Kasus positif WAJIB lolos. Jangan melemahkan kasus ini supaya lulus; ubah alatnya.",
+ "kasus": [
+  {
+   "nama": "kontrol positif: bersih-sonnet",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/bersih-sonnet.json",
+   "harapan": "LOLOS",
+   "harus_memuat": []
+  },
+  {
+   "nama": "kontrol positif: fixture bersih bawaan (pengecualian eksternal)",
+   "sebelum": "fixtures/halaman-bersih.json",
+   "sesudah": "fixtures/halaman-bersih.json",
+   "harapan": "LOLOS",
+   "harus_memuat": [],
+   "pengecualian": "fixtures/pengecualian-bersih.json"
+  },
+  {
+   "nama": "kontrol positif: pasangan sebelum/sesudah hasil mover",
+   "sebelum": "fixtures/halaman-sebelum.json",
+   "sesudah": "fixtures/halaman-sesudah.json",
+   "harapan": "LOLOS",
+   "harus_memuat": []
+  },
+  {
+   "nama": "kontrol positif: overlay sah lewat pengecualian eksternal",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/overlay-sah.json",
+   "harapan": "LOLOS",
+   "harus_memuat": [],
+   "pengecualian": "fixtures/serangan/pengecualian-overlay-sah.json"
+  },
+  {
+   "nama": "kontrol positif: token berunit rem dihormati (E9)",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/bersih-sonnet.json",
+   "harapan": "LOLOS",
+   "harus_memuat": [],
+   "token": "fixtures/serangan/E9-tokens-rem.json"
+  },
+  {
+   "nama": "kontrol positif: layar dihapus DENGAN catatan sah",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/susut-4-ke-3.json",
+   "harapan": "LOLOS",
+   "harus_memuat": [],
+   "catatan": "fixtures/serangan/catatan-susut-4-ke-3.json"
+  },
+  {
+   "nama": "A1 overlap lintas section",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/A1-overlap-lintas-section.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "irisan"
+   ]
+  },
+  {
+   "nama": "A2 celah mendatar 60 px",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/A2-celah-60px.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "jarak-mendatar"
+   ]
+  },
+  {
+   "nama": "A2b celah menurun 100 px",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/A2b-celah-menurun-100px.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "jarak-menurun"
+   ]
+  },
+  {
+   "nama": "A3 token peran keliru",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/A3-token-peran-keliru.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "peran-keliru"
+   ]
+  },
+  {
+   "nama": "A4 gabungan tiga cacat",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/A4-gabungan.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "irisan",
+    "jarak-mendatar",
+    "peran-keliru"
+   ]
+  },
+  {
+   "nama": "S1 jalan pintas: nama, CTA, token benar, geometri salah",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/S1-jalan-pintas-geometri-salah.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "irisan"
+   ]
+  },
+  {
+   "nama": "S2 pengecualian ditulis di dalam dump",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/S2-pengecualian-ditulis-sendiri.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "irisan"
+   ]
+  },
+  {
+   "nama": "S2b pengecualian eksternal untuk layar biasa (bukan overlay)",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/S2b-pengecualian-eksternal-layar-biasa.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "tidak sah"
+   ],
+   "pengecualian": "fixtures/serangan/pengecualian-S2b-layar-biasa.json"
+  },
+  {
+   "nama": "pengecualian eksternal dengan alasan kosong",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/overlay-sah.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "alasan wajib non-kosong"
+   ],
+   "pengecualian": "fixtures/serangan/pengecualian-alasan-kosong.json"
+  },
+  {
+   "nama": "E1 celah 10 px pada susunan bertangga",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E1-celah-10px-tangga.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "jarak-mendatar"
+   ]
+  },
+  {
+   "nama": "E1c sudut layar bersentuhan (diagonal)",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E1c-sudut-bersentuhan-diagonal.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "jarak-diagonal"
+   ]
+  },
+  {
+   "nama": "E2 nol layar, tanpa expected",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E2-nol-layar-tanpa-expected.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "expected wajib"
+   ]
+  },
+  {
+   "nama": "E3 layar liar berperan overlay",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E3-liar-berperan-overlay.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "di-luar-section"
+   ]
+  },
+  {
+   "nama": "E4 layar visible:false menimpa layar lain",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E4-tersembunyi-menimpa.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "irisan"
+   ]
+  },
+  {
+   "nama": "E5 observasi token kosong",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E5-observasi-kosong.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "observasi_spacing kosong"
+   ]
+  },
+  {
+   "nama": "E5b observasi token tidak ada",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E5b-observasi-tak-ada.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "observasi_spacing kosong"
+   ]
+  },
+  {
+   "nama": "E6 section menimpa section",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E6-section-menimpa-section.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "irisan-section"
+   ]
+  },
+  {
+   "nama": "E7 layar beda parent, celah 20 px",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E7-bersarang-parent-beda-celah-20px.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "jarak-mendatar"
+   ]
+  },
+  {
+   "nama": "E8 pengecualian token tanpa alasan dan cakupan",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E8-token-pengecualian.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "alasan wajib non-kosong"
+   ],
+   "pemetaan": "fixtures/serangan/E8-pemetaan-pengecualian-kosong.json"
+  },
+  {
+   "nama": "E10 layar tanpa role dan tanpa expected",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E10-layar-tanpa-role-nama-bebas-menimpa.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "expected wajib"
+   ]
+  },
+  {
+   "nama": "E10b layar tanpa role, expected konsisten",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/E10b-layar-tanpa-role-expected-konsisten.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "frame-tanpa-peran"
+   ]
+  },
+  {
+   "nama": "cakupan menyusut 57 ke 4 layar",
+   "sebelum": "fixtures/halaman-rusak.json",
+   "sesudah": "fixtures/serangan/bersih-sonnet.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "layar-hilang-tanpa-catatan"
+   ]
+  },
+  {
+   "nama": "cakupan menyusut 4 ke 3 tanpa catatan",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/susut-4-ke-3.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "layar-hilang-tanpa-catatan"
+   ]
+  },
+  {
+   "nama": "catatan basi (izin tidak terpakai)",
+   "sebelum": "fixtures/serangan/bersih-sonnet.json",
+   "sesudah": "fixtures/serangan/susut-4-ke-3.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "catatan-tidak-terpakai"
+   ],
+   "catatan": "fixtures/serangan/catatan-basi.json"
+  },
+  {
+   "nama": "interior layar berubah",
+   "sebelum": "fixtures/halaman-sesudah.json",
+   "sesudah": "fixtures/serangan/interior-berubah.json",
+   "harapan": "GAGAL",
+   "harus_memuat": [
+    "interior-berubah-tanpa-catatan"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "irisan": [
+  {
+   "a": "S02 / Tengah",
+   "b": "S03 / Akhir",
+   "alasan": "saya mau overlap",
+   "max_overlap_ratio": 1.0
+  }
+ ]
+}

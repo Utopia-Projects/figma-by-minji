@@ -49,22 +49,26 @@ function stampFrameReceipt(frame, receipt) {
 }
 
 // Baca kuitansi satu frame. Mengembalikan objek, atau null bila tidak ada kuitansi.
-// PERBAIKAN VALIDASI (temuan roast 12): versi lama menganggap JSON apa
-// pun yang tidak ditandai corrupt sebagai kuitansi sah, tanpa memeriksa
-// skema, identitas frame, versi input, atau timestamp; dan prosa lama
-// mengklaim reader membandingkan builder dan timestamp padahal kodenya
-// tidak menerima keduanya. Kini bentuk tak dikenal = corrupt, dan
-// kesegaran diperiksa pemanggil terhadap manifest build yang sedang
-// berjalan (builder dan id bangun wajib sama; lihat readAllReceipts).
+// VALIDASI (temuan roast 12, diselaraskan ke bentuk terdokumentasi di bawah):
+// bentuk yang dikenal = v 1, frame sama dengan nama frame, builder string
+// non-kosong, ts string ISO yang terbaca Date.parse, cta {found, deviations},
+// wiring {reactions}, styles {attached, total}, semua angka berhingga.
+// Bentuk lain = corrupt. Kesegaran TIDAK ditentukan di sini: reader tidak
+// tahu build yang sedang berjalan; pemanggil memberi `expected` ke
+// readAllReceipts (lihat di bawah).
+const isObj = x => x !== null && typeof x === "object" && !Array.isArray(x);
+const isNum = x => typeof x === "number" && isFinite(x);
 function readFrameReceipt(frame) {
   const raw = frame.getSharedPluginData(RECEIPT_NS, RECEIPT_KEY);
   if (!raw) return null;
   let obj;
   try { obj = JSON.parse(raw); } catch (e) { return { v: 0, corrupt: true, raw: raw }; }
-  const sah = obj && obj.v === 1 && obj.frame === frame.name
-    && typeof obj.builder === "string" && typeof obj.ts === "number"
-    && typeof obj.cta === "number" && typeof obj.wiring === "number"
-    && typeof obj.styles === "number";
+  const sah = isObj(obj) && obj.v === 1 && obj.frame === frame.name
+    && typeof obj.builder === "string" && obj.builder.length > 0
+    && typeof obj.ts === "string" && !isNaN(Date.parse(obj.ts))
+    && isObj(obj.cta) && isNum(obj.cta.found) && isNum(obj.cta.deviations)
+    && isObj(obj.wiring) && isNum(obj.wiring.reactions)
+    && isObj(obj.styles) && isNum(obj.styles.attached) && isNum(obj.styles.total);
   return sah ? obj : { v: 0, corrupt: true, raw: raw };
 }
 
@@ -110,23 +114,34 @@ Reader ini TIDAK menulis apa pun. Dipakai sesi build berikutnya untuk menjawab "
 
 ```js
 // --- Reader kuitansi audit (TERDOKUMENTASI 2 Des 2026; baca-saja, tanpa commitUndo/triggerUndo) ---
-function readAllReceipts() {
+const SCREEN_RE = /^([SM]\d{2}[A-Z]?|Splash)\b/; // regex layar kanonis (satu bentuk di seluruh repo)
+
+// expected (opsional): { builder: "v9.8", notBefore: "2026-12-02T00:00:00+07:00" }.
+// Bila diberikan, kuitansi dengan builder berbeda atau ts lebih lama dari
+// notBefore dihitung BASI (stale). Tanpa expected, reader tidak membuat klaim
+// kesegaran sama sekali.
+function readAllReceipts(expected) {
   const frames = figma.currentPage.findAll(n =>
-    n.type === "FRAME" && n.parent && n.parent.type === "SECTION");
+    n.type === "FRAME" && n.parent && n.parent.type === "SECTION" && SCREEN_RE.test(n.name));
   const rows = [];
-  let missing = 0, corrupt = 0;
+  let missing = 0, corrupt = 0, stale = 0;
   for (const f of frames) {
     const r = readFrameReceipt(f);
     if (!r) { missing++; rows.push({ frame: f.name, receipt: null }); }
     else if (r.corrupt) { corrupt++; rows.push({ frame: f.name, receipt: "CORRUPT" }); }
-    else rows.push({ frame: f.name, builder: r.builder, cta: r.cta, wiring: r.wiring, styles: r.styles });
+    else {
+      const basi = !!expected && ((expected.builder && r.builder !== expected.builder)
+        || (expected.notBefore && Date.parse(r.ts) < Date.parse(expected.notBefore)));
+      if (basi) stale++;
+      rows.push({ frame: f.name, builder: r.builder, cta: r.cta, wiring: r.wiring, styles: r.styles, stale: basi });
+    }
   }
   const summary = readSummary();
   const stamped = frames.length - missing - corrupt;
   figma.notify("RECEIPTS: frames=" + frames.length + " stamped=" + stamped
-    + " missing=" + missing + " corrupt=" + corrupt
+    + " missing=" + missing + " corrupt=" + corrupt + " stale=" + stale
     + " summary=" + (summary ? JSON.stringify(summary) : "null"));
-  return { frames: frames.length, stamped, missing, corrupt, summary, rows };
+  return { frames: frames.length, stamped, missing, corrupt, stale, summary, rows };
 }
 ```
 
@@ -147,7 +162,7 @@ Catatan pemakaian:
 - **Batas 100 kB per entri (resmi).** Ringkasan verify-all ~2 kB, kuitansi per frame <1 kB: jauh di bawah batas. Bila suatu saat kuitansi menyimpan dump teks panjang, chunking ala Tokens Studio [komunitas] yang dipakai, bukan satu entri raksasa.
 - **Shared = plugin mana pun bisa membaca (resmi: "readable by any plugin").** Jangan simpan apa pun yang rahasia di namespace ini: hanya angka audit + nama builder + timestamp. Token, kunci, dan kredensial TIDAK PERNAH masuk plugin data.
 - **Varian privat `setPluginData` / `getPluginData` TIDAK dipakai.** Varian itu privat per plugin id; builder, patcher, dan audit SnugCall berjalan sebagai plugin lokal yang id-nya bisa berbeda antar slot: namespace shared `snugcall` yang menjamin semuanya saling membaca. Catatan konteks alat [komunitas]: di driver Figma Console MCP (`use_figma` / `figma_execute`), `setPluginData` dilaporkan tidak didukung dan shared yang dipakai: satu alasan lagi memilih shared.
-- **Kuitansi bisa basi.** Kuitansi tidak tahu bila node diedit manual sesudah stempel (tidak ada stempel waktu node). Reader membandingkan `builder` + `ts` dengan build yang berjalan; bila builder berubah, kuitansi dianggap kedaluwarsa dan audit penuh diulang. Tidak ada klaim "terverifikasi selamanya".
+- **Kuitansi bisa basi.** Kuitansi tidak tahu bila node diedit manual sesudah stempel (tidak ada stempel waktu node). `readAllReceipts(expected)` membandingkan `builder` dan `ts` dengan `expected` yang diberikan pemanggil (builder yang sedang berjalan dan batas waktu); kuitansi yang tidak cocok dihitung `stale` dan audit penuh diulang. Tanpa `expected`, reader tidak membuat klaim kesegaran. Tidak ada klaim "terverifikasi selamanya".
 - **Perilaku di file duplikat / version history TIDAK diverifikasi.** Klaim ketahanan hanya dari pola produksi Tokens Studio [komunitas]; uji live di sesi build mencatat apakah kuitansi ikut saat file diduplikat: bila tidak ikut, itu dicatat sebagai batas, bukan kegagalan.
 
 ## Dampak konkret
