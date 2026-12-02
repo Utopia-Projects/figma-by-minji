@@ -1,0 +1,41 @@
+{
+ "alat": "tools/token_audit.py",
+ "halaman": "01_Flows",
+ "observasi_diperiksa": 6,
+ "deviasi": [
+  {
+   "path": "S01 / Beranda",
+   "properti": "paddingLeft",
+   "nilai_aktual": 16,
+   "satuan": "px",
+   "nilai_aktual_px": 16.0,
+   "token_wajib": "spacing.pagePadding",
+   "nilai_token_wajib": 24.0,
+   "jenis": "peran-keliru",
+   "nilai_sama_dengan_token_lain": [
+    "spacing.cardPadding",
+    "spacing.cardInset"
+   ]
+  },
+  {
+   "path": "S02 / Latihan",
+   "properti": "paddingRight",
+   "nilai_aktual": 22,
+   "satuan": "px",
+   "nilai_aktual_px": 22.0,
+   "token_wajib": "spacing.pagePadding",
+   "nilai_token_wajib": 24.0,
+   "jenis": "nilai-ajaib",
+   "nilai_sama_dengan_token_lain": []
+  }
+ ],
+ "temuan_terbuka": [
+  {
+   "path": "S02 / Latihan",
+   "properti": "paddingRight",
+   "alasan": "nilai tidak terpetakan ke token mana pun"
+  }
+ ],
+ "pengecualian_terpakai": [],
+ "hasil": "GAGAL"
+}

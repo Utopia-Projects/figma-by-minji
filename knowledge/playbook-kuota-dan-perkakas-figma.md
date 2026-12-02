@@ -2,6 +2,25 @@
 
 Sumber: dokumentasi resmi Figma (developers.figma.com/docs/figma-mcp-server/rate-limits-access/, dibaca 2 Nov 2026) + whoami akun Dany (bebas kuota).
 
+## Tabel pemilihan runtime (kanonis, putaran perbaikan roast Desember 2026)
+
+Berkas ini dulu memuat dua jalur default yang bertabrakan (Desktop
+Bridge di aturan hemat butir 1, lalu FigCraft CLI di aturan berdiri
+1 Des 2026). Yang berlaku kini satu tabel ini, sama dengan SKILL.md
+bagian 0:
+
+| Kebutuhan | Runtime | Catatan |
+|---|---|---|
+| Baca, tulis, render berkas .fig lokal | FigCraft CLI di mini | default semua kerja berkas lokal; nol kuota |
+| Berkas cloud baru, kolaborasi cloud | MCP Figma resmi | kuota 20/bulan Starter; tiap pemakaian disebut alasannya |
+| Manipulasi file yang sedang terbuka di Desktop | Plugin API di Figma Desktop | mode gagalnya sendiri; bukan jalur verifikasi berkas lokal |
+
+Jaminan transaksi juga dipisah per runtime dan tidak ada yang "aman
+mutlak": CLI bekerja per sesi atas salinan dengan baca balik; MCP
+resmi terikat kuota dan sesi server; Desktop dan plugin bisa gagal di
+validator atau terputus di tengah. Aturan hemat butir 1 di bawah
+dibaca tunduk pada tabel ini.
+
 ## Angka
 - Semua team Dany = tier Starter (whoami: "Dany Arkham's Team" seat Full tapi tier starter; team pemilik file SnugCall = team::938007864604899508).
 - Starter = maksimal 20 panggilan tool per BULAN (dok resmi: View/Collab "Up to 20 per month" di semua plan; bagian remediasi: "Starter plan (20 per month)"). Kuota mengikuti plan pemilik file, bukan seat tertinggi akun.

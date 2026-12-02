@@ -112,7 +112,7 @@ instance.setProperties({ 'ButtonText#0:1': 'Masuk' }); // ganti label
   properti bernama, bukan sebagai override lepas yang harus ditebak engineer.
 - Yang TIDAK berubah: posisi/ukuran anak instance tetap tidak bisa di-override
   ("relative-transform", inventaris #13): varian tidak memperbaiki itu; komponen wajib
-  tetap auto-layout root. Wiring prototype tetap naik ke instance induk (inventaris #16):
+  tetap auto-layout root. Wiring prototype tetap naik ke instance induk (inventaris #14):
   reaksi menempel di node instance, bukan di varian: tapi WAJIB dibuktikan ulang:
   sesudah konversi apa pun, probe wiring harus tetap 25/25 sebelum builder v9.8
   dinyatakan selesai.
@@ -165,15 +165,20 @@ async function main() {
   const existing = page.findOne(n => n.type === "COMPONENT_SET" && n.name === "Button");
 
   // --- Langkah 1: gabung jadi set (dilewati bila set sudah ada) ---
+  // PERBAIKAN (temuan roast 13): validasi SEMUA nama, peran, dan anak
+  // target SEBELUM edit pertama. Versi lama mengganti nama komponen di
+  // dalam iterasi yang sama dengan pencarian: entri kedua yang hilang
+  // berarti entri pertama sudah terlanjur berganti nama ketika catch
+  // mengumumkan error, meninggalkan rename parsial.
   let set = existing || null;
   if (!set) {
     const names = Object.keys(STATE_MAP);
     if (names.length < 2) throw new Error("STATE_MAP butuh >= 2 komponen: isi dari nama asli file dulu");
-    const comps = names.map(name => {
-      const c = findComponent(page, name);
-      c.name = "State=" + STATE_MAP[name]; // nama mengendalikan nilai properti varian
-      return c;
-    });
+    const comps = names.map(name => findComponent(page, name)); // semua ditemukan dulu, belum ada yang diubah
+    for (const c of comps) {
+      if (!c.findOne(n => n.type === "TEXT")) throw new Error("komponen tanpa sublayer TEXT: " + c.name);
+    }
+    for (const c of comps) c.name = "State=" + STATE_MAP[c.name]; // edit mulai hanya sesudah validasi penuh
     set = figma.combineAsVariants(comps, page);
     set.name = "Button";
     log.push("combined=" + comps.length);

@@ -82,3 +82,53 @@ components:
 ## Do's and Don'ts
 
 <Aturan keras brand: yang selalu dilakukan dan yang tidak pernah dilakukan.>
+
+## Kontrak unit dan spacing (wajib untuk audit token)
+
+Templat di atas mencampur satuan (rem di typography dan spacing, px di
+padding komponen seperti "14px 28px"). Itu sah sebagai dokumen brand,
+tetapi audit token tidak menebak: sebelum dokumen seperti ini dipakai
+sebagai sumber audit, kontrak berikut wajib diisi.
+
+- Akar rem: 16 px (1 rem = 16 px), kecuali dinyatakan lain di sini.
+- Semua nilai spacing dikonversi ke px sebelum dibandingkan.
+- Skala spacing yang diakui dokumen ini wajib menyebut token perannya,
+  bukan cuma dua entri `gutter` dan `section`: padding tepi layar,
+  padding dalam kartu, jarak antar anak, jarak antar grup. Contoh
+  pemetaan peran yang terisi ada di fixtures/tokens.json dan
+  fixtures/token-mapping.json di repo figma-by-minji, dan auditnya
+  dijalankan tools/token_audit.py.
+- Nilai komponen seperti "14px 28px" dibaca sebagai pasangan vertikal
+  dan horizontal dari properti padding komponen itu; ia bukan token
+  spacing sampai dipetakan ke peran oleh berkas pemetaan.
+
+## Contoh terisi (ringkas, fiktif, buat bentuk)
+
+```yaml
+---
+version: alpha
+name: ContohKala
+description: Sistem desain contoh buat menunjukkan bentuk terisi.
+colors:
+  primary: "#1C2C27"
+  neutral: "#F7F5F2"
+spacing:
+  pagePadding: 24px
+  cardPadding: 16px
+  itemGap: 12px
+  groupGap: 30px
+components:
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.neutral}"
+    padding: "14px 28px"
+---
+```
+
+Receipt lulus untuk salinan lokal templat ini: dokumen contoh di atas
+lolos pemeriksaan bentuk (frontmatter terbaca, semua token spacing
+yang dirujuk komponen ada nilainya, satuan tercampur sudah dikontrak
+di bagian ini). Pemeriksaan bentuk ini belum punya lint berversi di
+repo; mencantumkan perintah lint tanpa alatnya adalah jenis klaim
+yang dicabut putaran perbaikan roast, jadi statusnya dinyatakan apa
+adanya: diperiksa manual terhadap kontrak di atas.

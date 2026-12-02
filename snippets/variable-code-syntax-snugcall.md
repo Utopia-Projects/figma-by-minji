@@ -80,6 +80,15 @@ ke status terkunci-plan, bukan TERBUKTI.
 
 ## Snippet: setter idempoten + audit baca-balik
 
+PREFLIGHT WAJIB (temuan roast 15): sebelum setter atau audit jalan,
+daftar 15 nama variable yang diharapkan ditulis eksplisit di log run
+dan dibandingkan dengan koleksi yang ditemukan. Versi lama mengaudit
+kembali koleksi apa pun yang kebetulan ditemukan lalu melaporkan hasil
+atas populasi yang tidak diverifikasi: nama hilang atau nama ekstra
+tidak pernah menjadi temuan. Kini: selisih daftar nama (hilang atau
+ekstra) adalah temuan yang menggagalkan toast sukses, dan audit
+melaporkan nilai lama dan baru per variable, bukan cuma hitungan.
+
 Pola plugin sekali-jalan yang sama seperti patcher styles / devStatus / export
 pipeline. Dijalankan di sesi build bersama Dany, BUKAN di run riset.
 

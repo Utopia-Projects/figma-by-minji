@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="360" viewBox="0 0 360 800">
+<rect x="0" y="0" width="360" height="800" fill="#10201a" stroke="#b5c8bd" stroke-width="3"/>
+<text x="12" y="26" font-family="monospace" font-size="15" fill="#e8f2ec">S01 / Beranda</text>
+<rect x="24" y="24" width="312" height="130" fill="#253d32" stroke="#7fa58c" stroke-width="1.5"/>
+<text x="30" y="42" font-family="monospace" font-size="12" fill="#cfe3d6">Header</text>
+<rect x="24" y="178" width="312" height="180" fill="#253d32" stroke="#7fa58c" stroke-width="1.5"/>
+<text x="30" y="196" font-family="monospace" font-size="12" fill="#cfe3d6">Kartu status</text>
+<rect x="24" y="382" width="312" height="96" fill="#253d32" stroke="#7fa58c" stroke-width="1.5"/>
+<text x="30" y="400" font-family="monospace" font-size="12" fill="#cfe3d6">Daftar kartu</text>
+<rect x="24" y="690" width="312" height="56" fill="#253d32" stroke="#7fa58c" stroke-width="1.5"/>
+<text x="30" y="708" font-family="monospace" font-size="12" fill="#cfe3d6">Button/Primary</text>
+</svg>

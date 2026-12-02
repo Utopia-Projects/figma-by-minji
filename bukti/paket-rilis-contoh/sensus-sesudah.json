@@ -1,0 +1,13 @@
+{
+ "alat": "tools/census.py",
+ "halaman": "01_Flows",
+ "cakupan": {
+  "layar": 5,
+  "layar_tersembunyi_dikecualikan": 0,
+  "section": 2,
+  "overlay": 0
+ },
+ "pengecualian_terpakai": [],
+ "pelanggaran": [],
+ "putusan": "LOLOS"
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "node": "01_Flows > Alur 1 > S02 / Latihan",
+  "jenis": "berubah",
+  "delta": {
+   "x": [
+    300,
+    480
+   ]
+  }
+ },
+ {
+  "node": "01_Flows > Alur 1 > S03 / Perisai",
+  "jenis": "berubah",
+  "delta": {
+   "x": [
+    700,
+    920
+   ]
+  }
+ },
+ {
+  "node": "01_Flows > Grup konektor > Konektor Alur 1",
+  "jenis": "berubah",
+  "delta": {
+   "points": [
+    [
+     [
+      400,
+      500
+     ],
+     [
+      300,
+      500
+     ],
+     [
+      300,
+      860
+     ]
+    ],
+    [
+     [
+      660,
+      905
+     ],
+     [
+      660,
+      950
+     ],
+     [
+      1100,
+      950
+     ],
+     [
+      1100,
+      905
+     ]
+    ]
+   ]
+  }
+ }
+]

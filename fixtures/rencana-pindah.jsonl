@@ -1,0 +1,3 @@
+{"op": "pindah", "target": {"induk": "Alur 1", "nama": "S02 / Latihan"}, "ke": {"x": 480, "y": 100}}
+{"op": "pindah", "target": {"induk": "Alur 1", "nama": "S03 / Perisai"}, "ke": {"x": 920, "y": 100}}
+{"op": "rute-ulang", "target": {"induk": "01_Flows", "nama": "Konektor Alur 1"}, "titik": [[660, 905], [660, 950], [1100, 950], [1100, 905]]}

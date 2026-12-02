@@ -1,0 +1,14 @@
+{
+ "alat": "tools/cta_check.py",
+ "cek": "nama layar dan CTA (bukan putusan kelayakan desain)",
+ "jumlah_frame_layar": 5,
+ "per_alur": {
+  "Alur 1": 3,
+  "Alur 2": 2
+ },
+ "jumlah_cta_terdata": 5,
+ "deviasi": [],
+ "masalah_cakupan": [],
+ "hasil": "LOLOS",
+ "catatan": "Cek ini lolos tidak berarti desain layak. Putusan ada di tools/gate.py."
+}

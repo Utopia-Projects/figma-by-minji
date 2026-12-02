@@ -53,6 +53,18 @@ gagal karena plan, kapasitas ini tetap TERDOKUMENTASI di level API tapi terkunci
 
 ## Snippet: setter idempoten + audit baca-balik
 
+SYARAT BUKTI (temuan roast 12, putaran perbaikan Desember 2026): DESC
+di bawah TIDAK boleh lagi berupa literal yang diketik di skrip. Ia
+wajib dibangun dari artefak kelulusan build yang sedang distempel
+(manifest paket gerbang atau log audit build itu), dan setter wajib
+MENOLAK berjalan bila bukti itu tidak ada, tidak lengkap, atau
+bertanggal lebih lama dari build yang dibuka. Literal v9.7 di contoh
+ini adalah contoh isi dari build 7 Nov 2026, bukan nilai bawaan.
+Bacaan balik juga wajib membandingkan ISI description, bukan cuma
+tipe status: stempel dengan description basi terhitung belum siap.
+Sampai syarat ini dipenuhi di sesi build, snippet ini berstatus
+terdokumentasi, bukan siap handoff.
+
 Pola plugin sekali-jalan yang sama seperti patcher styles / export pipeline. `SCREENS`
 memakai pola nama audit CTA (tambah `Splash`, pelajaran probe 7 Nov 2026).
 

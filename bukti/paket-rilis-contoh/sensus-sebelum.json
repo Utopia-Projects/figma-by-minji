@@ -1,0 +1,28 @@
+{
+ "alat": "tools/census.py",
+ "halaman": "01_Flows",
+ "cakupan": {
+  "layar": 5,
+  "layar_tersembunyi_dikecualikan": 0,
+  "section": 2,
+  "overlay": 0
+ },
+ "pengecualian_terpakai": [],
+ "pelanggaran": [
+  {
+   "jenis": "irisan",
+   "a": "S01 / Beranda",
+   "b": "S02 / Latihan",
+   "luas_px2": 80000,
+   "rasio_terhadap_yang_kecil": 0.278
+  },
+  {
+   "jenis": "jarak-mendatar",
+   "a": "S02 / Latihan",
+   "b": "S03 / Perisai",
+   "jarak_px": 40,
+   "minimum_px": 80
+  }
+ ],
+ "putusan": "GAGAL"
+}

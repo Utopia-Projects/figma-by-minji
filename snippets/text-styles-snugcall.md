@@ -1,5 +1,13 @@
 # Text Styles SnugCall: dari SPECS ke `figma.createTextStyle()`
 
+CATATAN KEJUJURAN (putaran perbaikan roast, Desember 2026, temuan 15):
+status di bawah adalah laporan praktik. Kode discovery dan patcher
+final TIDAK ikut tersalin di berkas ini; implementasi yang hidup ada
+di folder plugin workspace Minji (patcher-styles-v2.js,
+census-styles.js, audit-styles-v2.js di ~/workspace/snugcall-figma/
+plugin). Angka hasil (44 style, 1003/1005) adalah angka laporan sesi
+itu, bukan hasil yang bisa diulang dari repo ini.
+
 Status: TERBUKTI + TUNTAS 3 Nov 2026. Tahap 1 ("Praktekin sekarang"): patcher v1 -
 5 style, 377 consumer. Tahap 2 (perintah Dany "Lanjut bikin tuntas sekalian"):
 census membuktikan file punya 44 kelas teks Roboto; patcher v2 discovery

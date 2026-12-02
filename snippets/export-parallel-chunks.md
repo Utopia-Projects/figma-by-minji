@@ -29,12 +29,12 @@ Dany (run riset dilarang menyentuh file Figma). Nol kuota MCP dipakai.
 
 ## Celah yang ditutup (terukur dari berkas sendiri, bukan dari dokumentasi saja)
 
-- Snippet export pipeline (#20, `figma-snippets/export-pipeline-snugcall.md`)
+- Snippet export pipeline (#20, `snippets/export-pipeline-snugcall.md`)
   menutup dengan catatan terbuka: "exportAsync 57 frame berurutan = 57 render;
   jalankan per alur saja (5–13 frame), bukan sekaligus: biaya render per
   frame belum terukur." Sampai hari ini tidak ada satu pun angka ms/frame di
   log eksekusi mana pun.
-- Jalur unduh UI (#25, `figma-snippets/plugin-ui-export-download.md`) juga
+- Jalur unduh UI (#25, `snippets/plugin-ui-export-download.md`) juga
   mengekspor per frame berurutan di thread utama sebelum `postMessage` ke UI -
   57 render berurutan adalah leher botol yang sama untuk varian "Unduh semua".
 - Biaya sebenarnya bukan satu render: melainkan 57 round-trip berurutan ke
@@ -102,6 +102,12 @@ async function exportChunk(frames) {
 }
 
 async function exportSemuaLayar(frames) {
+  // CATATAN MEMORI (temuan roast 14): array `hasil` menahan byte SEMUA
+  // frame sukses sampai fungsi selesai. Chunk membatasi jumlah render
+  // yang berjalan serempak, BUKAN total byte yang tertahan. Untuk file
+  // besar, tulis atau kirim byte tiap chunk sebelum lanjut ke chunk
+  // berikutnya dan kosongkan referensinya; jangan mengutip pola ini
+  // sebagai hemat memori tanpa perubahan itu.
   const hasil = [], gagal = [];
   let totalMs = 0, totalBytes = 0, terlambat = { nama: '', ms: 0 };
   for (let i = 0; i < frames.length; i += EXPORT_CHUNK) {

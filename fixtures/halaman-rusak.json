@@ -1,0 +1,1037 @@
+{
+ "format": "figcraft-node-dump/1",
+ "page": {
+  "id": "0:1",
+  "name": "01_Flows"
+ },
+ "expected": {
+  "screens": 57,
+  "flows": {
+   "Alur 1": 30,
+   "Alur 2": 27
+  }
+ },
+ "observasi_spacing": [
+  {
+   "path": "S01 / Layar 01",
+   "konteks": "layar",
+   "properti": "paddingLeft",
+   "nilai": 24,
+   "unit": "px"
+  }
+ ],
+ "sumber": "Fixture regresi yang dihasilkan skrip generator sekali jalan (dicatat di docs/kasus-regresi-snugcall.md). Meniru demonstrasi roast: 57 nama layar sah termasuk Splash dan sufiks, semua CTA patuh, tetapi geometri rusak.",
+ "nodes": [
+  {
+   "id": "0:1",
+   "name": "01_Flows",
+   "type": "PAGE",
+   "x": 0,
+   "y": 0,
+   "width": 0,
+   "height": 800
+  },
+  {
+   "id": "1:1",
+   "name": "Cover / SnugCall",
+   "type": "FRAME",
+   "role": "cover",
+   "parent": "0:1",
+   "x": -1600,
+   "y": 0,
+   "width": 360,
+   "height": 800
+  },
+  {
+   "id": "2:1",
+   "name": "Alur 1",
+   "type": "SECTION",
+   "role": "section",
+   "parent": "0:1",
+   "x": 0,
+   "y": 0,
+   "width": 1800,
+   "height": 7400
+  },
+  {
+   "id": "3:1",
+   "name": "S01 / Layar 01",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 40,
+   "y": 100,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:2",
+   "name": "S02 / Layar 02",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 480,
+   "y": 100,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:3",
+   "name": "S03 / Layar 03",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 920,
+   "y": 100,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:4",
+   "name": "S04 / Layar 04",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 1360,
+   "y": 100,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:5",
+   "name": "S05 / Layar 05",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 40,
+   "y": 1020,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:6",
+   "name": "S06 / Layar 06",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 480,
+   "y": 1020,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:7",
+   "name": "S07 / Layar 07",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 920,
+   "y": 1020,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:8",
+   "name": "S08 / Layar 08",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 1360,
+   "y": 1020,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:9",
+   "name": "S09 / Layar 09",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 40,
+   "y": 1940,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:10",
+   "name": "S10 / Layar 10",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 480,
+   "y": 1940,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:11",
+   "name": "S11 / Layar 11",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 920,
+   "y": 1940,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:12",
+   "name": "S12 / Layar 12",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 1360,
+   "y": 1940,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:13",
+   "name": "S13 / Layar 13",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 40,
+   "y": 2860,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:14",
+   "name": "S14 / Layar 14",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 480,
+   "y": 2860,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:15",
+   "name": "S15 / Layar 15",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 920,
+   "y": 2860,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:16",
+   "name": "S16 / Layar 16",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 1360,
+   "y": 2860,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:17",
+   "name": "S17 / Layar 17",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 40,
+   "y": 3780,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:18",
+   "name": "S18 / Layar 18",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 480,
+   "y": 3780,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:19",
+   "name": "S19 / Layar 19",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 920,
+   "y": 3780,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:20",
+   "name": "S20 / Layar 20",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 1360,
+   "y": 3780,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:21",
+   "name": "S21 / Layar 21",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 40,
+   "y": 4700,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:22",
+   "name": "S22 / Layar 22",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 480,
+   "y": 4700,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:23",
+   "name": "S23 / Layar 23",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 920,
+   "y": 4700,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:24",
+   "name": "S24 / Layar 24",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 1360,
+   "y": 4700,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:25",
+   "name": "S25 / Layar 25",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 40,
+   "y": 5620,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:26",
+   "name": "S26 / Layar 26",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 480,
+   "y": 5620,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:27",
+   "name": "S27 / Layar 27",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 920,
+   "y": 5620,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:28",
+   "name": "S28 / Layar 28",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 1360,
+   "y": 5620,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:29",
+   "name": "S29 / Layar 29",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 40,
+   "y": 6540,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "3:30",
+   "name": "Splash / Brand moment (Dark)",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:1",
+   "x": 480,
+   "y": 6540,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "2:2",
+   "name": "Alur 2",
+   "type": "SECTION",
+   "role": "section",
+   "parent": "0:1",
+   "x": 0,
+   "y": 7640,
+   "width": 1800,
+   "height": 6520
+  },
+  {
+   "id": "4:1",
+   "name": "S30 / Layar 30",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 40,
+   "y": 7740,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:2",
+   "name": "S31 / Layar 31",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 440,
+   "y": 7740,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:3",
+   "name": "S32 / Layar 32",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 920,
+   "y": 7740,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:4",
+   "name": "S33 / Layar 33",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 1360,
+   "y": 7740,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:5",
+   "name": "S34 / Layar 34",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 40,
+   "y": 8660,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:6",
+   "name": "S35 / Layar 35",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 480,
+   "y": 8660,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:7",
+   "name": "S36 / Layar 36",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 920,
+   "y": 8660,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:8",
+   "name": "S37 / Layar 37",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 1360,
+   "y": 8660,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:9",
+   "name": "S38 / Layar 38",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 40,
+   "y": 9580,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:10",
+   "name": "S39 / Layar 39",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 480,
+   "y": 9580,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:11",
+   "name": "S40 / Layar 40",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 920,
+   "y": 9580,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:12",
+   "name": "S41 / Layar 41",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 1360,
+   "y": 9580,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:13",
+   "name": "S42 / Layar 42",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 40,
+   "y": 10500,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:14",
+   "name": "S43 / Layar 43",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 480,
+   "y": 10500,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:15",
+   "name": "S44 / Layar 44",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 920,
+   "y": 10500,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:16",
+   "name": "S45 / Layar 45",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 1360,
+   "y": 10500,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:17",
+   "name": "S46 / Layar 46",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 40,
+   "y": 11420,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:18",
+   "name": "S47 / Layar 47",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 480,
+   "y": 11420,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:19",
+   "name": "S48 / Layar 48",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 920,
+   "y": 11420,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:20",
+   "name": "S49 / Layar 49",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 1360,
+   "y": 11420,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:21",
+   "name": "S50 / Layar 50",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 40,
+   "y": 12340,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:22",
+   "name": "S51 / Layar 51",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 480,
+   "y": 12340,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:23",
+   "name": "S52 / Layar 52",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 920,
+   "y": 12340,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:24",
+   "name": "S53 / Layar 53",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 1360,
+   "y": 12340,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:25",
+   "name": "S54 / Layar 54",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 40,
+   "y": 13260,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:26",
+   "name": "S55 / Layar 55",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 4000,
+   "y": 100,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  },
+  {
+   "id": "4:99",
+   "name": "S56 / Duplikat persis",
+   "type": "FRAME",
+   "role": "screen",
+   "parent": "2:2",
+   "x": 40,
+   "y": 100,
+   "width": 360,
+   "height": 800,
+   "children_count": 10,
+   "cta": {
+    "kind": "Primary",
+    "w": 312,
+    "h": 56
+   }
+  }
+ ]
+}

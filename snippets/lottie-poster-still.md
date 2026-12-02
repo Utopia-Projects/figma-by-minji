@@ -3,6 +3,12 @@
 Status: **TERDOKUMENTASI 12 Nov 2026** (run cron REL A: Kapasitas Baru).
 Menutup kandidat inventaris #2. Eksekusi + verifikasi menunggu sesi build bersama Dany (run riset dilarang mengubah file Figma). Nol kuota MCP.
 
+CATATAN (putaran perbaikan roast, Desember 2026, temuan 15): fixture
+animasi yang bisa dibagikan, PNG hasil, dan fungsi Splash yang teruji
+belum ada di repo ini; angka dampak di berkas ini adalah target uji,
+bukan hasil yang sudah terjadi. Pemakaian helper gambar pada Splash
+lama adalah klaim praktik dari sesi builder, tanpa artefak di repo.
+
 ## Masalah yang ditutup
 
 File SnugCall hari ini memakai placeholder berlabel di semua hero animasi: rect `surface` + teks `Lottie · <nama> (placeholder ilustrasi)` (`hero()` di `plugin/code.js`). Animasi aslinya ada di repo (`assets/animations/*.json`, 2,5–15KB, digenerate `scripts/gen-lottie.mjs`) dan dipakai aplikasi sebagai hero onboarding: tapi file desain tidak pernah menunjukkan wujudnya. Kapasitas ini: render SATU frame beku dari JSON repo menjadi PNG, lalu tempel sebagai poster IMAGE di tempat placeholder: memakai pola `img()` + `b64bytes()` yang SUDAH hidup di builder (dipakai logo Splash).
@@ -86,7 +92,7 @@ Catatan perilaku yang TIDAK diklaim: apakah `goToAndStop` menggambar kanvas seca
 Struktur yang diganti (terverifikasi di `code.js`): `hero()` dipanggil SEBELUM `stackBegin(f, 261)`: band hero + teks placeholder tetap anak absolut frame (y 0–260), di luar kolom auto-layout v8. Jadi pass ini bekerja dari teks placeholder-nya:
 
 ```js
-// --- Poster Lottie (TERDOKUMENTASI 12 Nov 2026; snippet figma-snippets/lottie-poster-still.md) ---
+// --- Poster Lottie (TERDOKUMENTASI 12 Nov 2026; snippet snippets/lottie-poster-still.md) ---
 const LOTTIE_POSTERS = {
   // "welcome.dark":      { frame: 42, b64: "iVBOR... (tempel dari halaman render)" },
   // "permission.dark":   { frame: 38, b64: "..." },

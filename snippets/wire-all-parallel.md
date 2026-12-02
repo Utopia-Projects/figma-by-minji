@@ -68,24 +68,50 @@ for (const n of page.children) {
     hostsByFrame.set(f, byLabel);
   }
 }
-const wireOne = async (fromNode, label, toNode, idx) => {
-  const fail = (line) => ({ idx, line });
-  if (!fromNode || !toNode) return fail("SKIP no-node: " + label);
+const resolveHost = (fromNode, label) => {
+  if (!fromNode) return null;
   const byLabel = hostsByFrame.get(fromNode);
   const host0 = byLabel ? byLabel.get(label) : undefined;
-  if (!host0) return fail("MISS label: " + fromNode.name + " :: " + label);
+  if (!host0) return null;
   let host = host0;
   if (host.parent && host.parent.type === "INSTANCE") host = host.parent;
-  try {
-    await host.setReactionsAsync([{ trigger: { type: "ON_CLICK" }, actions: [{ type: "NODE", destinationId: toNode.id, navigation: "NAVIGATE", transition: { type: "DISSOLVE", duration: 0.25, easing: { type: "EASE_OUT" } }, preserveScrollPosition: false }] }]);
-    return { idx, line: "OK " + fromNode.name + " :: " + label, ok: true };
-  } catch (e) { return fail("FAIL " + fromNode.name + " :: " + label + " -> " + e.message); }
+  return host;
 };
-const jobs = [
-  ...WIRES.map(([a, label, b], i) => wireOne(findNode(a), label, findNode(b), i)),
-  wireOne(findState("S04 / State: Practice Done"), "Lanjut", findNode("S06"), 23),
-  wireOne(findNode("S16"), "Pratinjau: pembelian ditemukan", findState("S16 / State: Restore found"), 24),
+// PERBAIKAN (temuan roast 13): resolusi SEMUA host selesai dan dicek
+// unik SEBELUM satu pun setReactionsAsync dipanggil. Versi lama
+// menyelesaikan host di dalam tiap job paralel: dua job bisa menunjuk
+// host yang sama dan saling menimpa, sementara WIRED menghitung dua
+// "OK" dari setter yang resolve. Kini host ganda = gagal sebelum
+// mutasi, bukan sesudah.
+const wireSpecs = [
+  ...WIRES.map(([a, label, b], i) => ({ from: findNode(a), label, to: findNode(b), idx: i })),
+  { from: findState("S04 / State: Practice Done"), label: "Lanjut", to: findNode("S06"), idx: 23 },
+  { from: findNode("S16"), label: "Pratinjau: pembelian ditemukan", to: findState("S16 / State: Restore found"), idx: 24 },
 ];
+const hostSeen = new Map();
+for (const s of wireSpecs) {
+  s.host = resolveHost(s.from, s.label);
+  if (s.host) {
+    if (hostSeen.has(s.host.id)) throw new Error("host ganda sebelum mutasi: " + s.from.name + " :: " + s.label);
+    hostSeen.set(s.host.id, s);
+  }
+}
+const wireOne = async (s) => {
+  const fail = (line) => ({ idx: s.idx, line });
+  if (!s.from || !s.to) return fail("SKIP no-node: " + s.label);
+  if (!s.host) return fail("MISS label: " + s.from.name + " :: " + s.label);
+  try {
+    await s.host.setReactionsAsync([{ trigger: { type: "ON_CLICK" }, actions: [{ type: "NODE", destinationId: s.to.id, navigation: "NAVIGATE", transition: { type: "DISSOLVE", duration: 0.25, easing: { type: "EASE_OUT" } }, preserveScrollPosition: false }] }]);
+    // Baca balik: OK hanya bila reaksi yang terbaca di host cocok dengan
+    // manifest (satu reaksi, destinasi benar). Setter resolve saja
+    // tidak lagi cukup disebut ter-wire.
+    const back = (s.host.reactions || [])[0];
+    const dest = back && back.actions && back.actions[0] && back.actions[0].destinationId;
+    if (dest !== s.to.id) return fail("BACA-BALIK meleset: " + s.from.name + " :: " + s.label);
+    return { idx: s.idx, line: "OK " + s.from.name + " :: " + s.label, ok: true };
+  } catch (e) { return fail("FAIL " + s.from.name + " :: " + s.label + " -> " + e.message); }
+};
+const jobs = wireSpecs.map(wireOne);
 const results = await Promise.all(jobs); // urutan hasil = urutan jobs (jaminan Promise.all)
 WIRED = results.filter((r) => r.ok).length;
 WLOG.push(...results.map((r) => r.line));

@@ -28,7 +28,7 @@ Tidak ada sumber [komunitas] yang dipakai untuk perilaku inti; semua klaim di at
 Aturan urutan: absolutize adalah POST-PASS, dipanggil sesudah `stackBegin` selesai membentuk kolom (pola yang sama dengan converter v8 #16). Jangan tandai ABSOLUTE sebelum `stackBegin` sebelum diuji apakah converter melewati anak ABSOLUTE atau ikut menyapunya (lihat Batas).
 
 ```js
-// --- Anak absolut di kolom auto-layout (TERDOKUMENTASI 28 Nov 2026; snippet figma-snippets/absolute-in-autolayout-snugcall.md) ---
+// --- Anak absolut di kolom auto-layout (TERDOKUMENTASI 28 Nov 2026; snippet snippets/absolute-in-autolayout-snugcall.md) ---
 // ABSOLUTE_NODES diisi di sesi build dari NAMA ASLI file (bukan ditebak) - pola yang sama dengan STATE_MAP di #23.
 // Tiap butir: { frameName, nodeName, x, y, constraints } - x/y relatif terhadap frame kolom.
 const ABSOLUTE_NODES = [
@@ -40,6 +40,17 @@ function absolutize(node, want) {
   const parent = node.parent;
   if (!parent || parent.type !== "FRAME" || parent.layoutMode === "NONE") {
     return { node: node.name, ok: false, reason: "bukan anak langsung frame auto-layout" };
+  }
+  // PERBAIKAN (temuan roast 13): dua penjaga yang dulu tidak ada.
+  // (1) Induk berotasi ditolak eksplisit: offset di bawah cuma membaca
+  // komponen translasi transform, jadi pada induk berotasi koordinat
+  // dunia tidak bisa diubah ke lokal tanpa invers transform.
+  // (2) Konfigurasi kosong menghasilkan ok=0/0 yang dulu bisa terbaca
+  // sebagai sukses; pemanggil wajib memperlakukan 0 target sebagai
+  // "tidak dijalankan", bukan lulus (lihat catatan sesudah cuplikan).
+  const pT = parent.absoluteTransform;
+  if (pT[0][1] !== 0 || pT[1][0] !== 0) {
+    return { node: node.name, ok: false, reason: "induk berotasi: ditolak, butuh invers transform" };
   }
   // Tangkap geometri SEBELUM membalik: halaman resmi menyatakan x/y/relativeTransform berubah saat properti ditulis.
   const parentHBefore = parent.height;

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="360" viewBox="0 0 360 800">
+<rect x="0" y="0" width="360" height="800" fill="#10201a" stroke="#b5c8bd" stroke-width="3"/>
+<text x="12" y="26" font-family="monospace" font-size="15" fill="#e8f2ec">S02 / Latihan</text>
+<rect x="24" y="60" width="312" height="312" fill="#253d32" stroke="#7fa58c" stroke-width="1.5"/>
+<text x="30" y="78" font-family="monospace" font-size="12" fill="#cfe3d6">PracticePhone</text>
+<rect x="80" y="420" width="200" height="64" fill="#253d32" stroke="#7fa58c" stroke-width="1.5"/>
+<text x="86" y="438" font-family="monospace" font-size="12" fill="#cfe3d6">HoldPill</text>
+<rect x="24" y="690" width="312" height="56" fill="#253d32" stroke="#7fa58c" stroke-width="1.5"/>
+<text x="30" y="708" font-family="monospace" font-size="12" fill="#cfe3d6">Button/Primary</text>
+</svg>

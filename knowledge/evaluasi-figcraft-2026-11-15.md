@@ -1,5 +1,16 @@
 # FigCraft (ArtCraft): Evaluasi Minji, 15 Nov 2026
 
+CATATAN PENYEMPITAN (putaran perbaikan roast, Desember 2026, temuan 9):
+klaim di berkas ini dinilai ulang per subklaim di STATUS.md. Dua
+penyempitan yang mengikat pembaca: (1) "materi kebaca utuh" dan "nggak
+belajar 2x" adalah klaim yang melampaui bukti yang dilampirkan; yang
+terbukti adalah angka baca pada uji kecil yang tercatat (4/4) dan
+hitungan file, dan teks di bawah harus dibaca sebatas itu. (2) PNG
+yang dirujuk evaluasi tidak tersimpan di repo ini, dan `info` dengan
+nol "warn" tidak membuktikan tidak ada peringatan impor. Satu hal yang
+tetap dipertahankan roast: berkas ini mencatat angka baca file asli
+dan mengakui dialog impor belum membuktikan isi kanvas.
+
 Pertanyaan Dany: jalur resmi Figma buat inject code itu berbayar (MCP kuota): ada part FigCraft open-source yang lebih bervalue buat setup kita? Dan: karena ArtCraft niru Figma beneran, materi Figma harusnya kepakai otomatis, nggak belajar 2x.
 
 ## Vonis

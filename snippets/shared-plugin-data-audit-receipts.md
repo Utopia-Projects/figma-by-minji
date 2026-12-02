@@ -35,7 +35,7 @@ Tidak ada sumber [komunitas] yang dipakai untuk perilaku inti API; semua klaim t
 Namespace: `snugcall` (≥3 karakter alfanumerik, mengidentifikasi keluarga alat SnugCall: builder, patcher, audit, verify-all: bukan satu plugin id). Satu key per frame: `verify`. Satu key di document root: `verify-summary`.
 
 ```js
-// --- Kuitansi audit tak terlihat (TERDOKUMENTASI 2 Des 2026; snippet figma-snippets/shared-plugin-data-audit-receipts.md) ---
+// --- Kuitansi audit tak terlihat (TERDOKUMENTASI 2 Des 2026; snippet snippets/shared-plugin-data-audit-receipts.md) ---
 const RECEIPT_NS = "snugcall";
 const RECEIPT_KEY = "verify";          // per frame layar
 const RECEIPT_SUMMARY_KEY = "verify-summary"; // di figma.root
@@ -49,10 +49,23 @@ function stampFrameReceipt(frame, receipt) {
 }
 
 // Baca kuitansi satu frame. Mengembalikan objek, atau null bila tidak ada kuitansi.
+// PERBAIKAN VALIDASI (temuan roast 12): versi lama menganggap JSON apa
+// pun yang tidak ditandai corrupt sebagai kuitansi sah, tanpa memeriksa
+// skema, identitas frame, versi input, atau timestamp; dan prosa lama
+// mengklaim reader membandingkan builder dan timestamp padahal kodenya
+// tidak menerima keduanya. Kini bentuk tak dikenal = corrupt, dan
+// kesegaran diperiksa pemanggil terhadap manifest build yang sedang
+// berjalan (builder dan id bangun wajib sama; lihat readAllReceipts).
 function readFrameReceipt(frame) {
   const raw = frame.getSharedPluginData(RECEIPT_NS, RECEIPT_KEY);
   if (!raw) return null;
-  try { return JSON.parse(raw); } catch (e) { return { v: 0, corrupt: true, raw: raw }; }
+  let obj;
+  try { obj = JSON.parse(raw); } catch (e) { return { v: 0, corrupt: true, raw: raw }; }
+  const sah = obj && obj.v === 1 && obj.frame === frame.name
+    && typeof obj.builder === "string" && typeof obj.ts === "number"
+    && typeof obj.cta === "number" && typeof obj.wiring === "number"
+    && typeof obj.styles === "number";
+  return sah ? obj : { v: 0, corrupt: true, raw: raw };
 }
 
 // Hapus kuitansi satu frame. Nilai "" menghapus pasangan key/value (kalimat resmi).

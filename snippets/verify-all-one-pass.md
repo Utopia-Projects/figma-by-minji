@@ -3,6 +3,21 @@
 Status: **TERDOKUMENTASI 21 Nov 2026** (run cron REL B: Efisiensi Eksekusi).
 Entri playbook: Efisiensi #12.
 
+CATATAN PUTARAN PERBAIKAN ROAST (Desember 2026, temuan 11): kerangka di
+bawah ini masih kerangka. Kelima fungsi auditnya (auditStyles, auditCTA,
+auditWiring, auditDumpcheck, auditSpecs) masih berupa komentar, belum
+pernah ditulis penuh, dan blok yang benar-benar jalan di kerangka lama
+adalah penghapusan node log. Status jujurnya: RANCANGAN untuk runtime
+plugin. Padanan yang bisa dijalankan hari ini atas dump JSON adalah
+tools/census.py, tools/cta_check.py, tools/token_audit.py, dan
+tools/gate.py (satu traversal data per alat, keluaran JSON, tanpa
+menghapus node apa pun dari berkas desain). Aturan 4 di bawah (hapus
+log sebelum gather) berlaku hanya untuk implementasi plugin bila
+kelak ditulis; jalur tools tidak menghapus apa pun dan tidak menulis
+ke berkas desain. Konflik baseline yang dulu hidup di sini (Alur 1
+13 vs 14) diselesaikan dengan versi: 13 pada baseline v9.7, 14 sesudah
+Splash Dark masuk, total 57; lihat docs/kasus-regresi-snugcall.md.
+
 ## Masalah yang diukur (dari skrip audit yang ada hari ini)
 
 Verifikasi satu rebuild penuh hari ini = **5 plugin sekali-jalan = 5 sesi computer-use**,

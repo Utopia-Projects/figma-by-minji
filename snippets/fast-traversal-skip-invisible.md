@@ -5,6 +5,14 @@ di file (run riset dilarang mengubah file Figma); pakai pertama kali di plugin
 audit/dump berikutnya, lalu naik TERBUKTI bila traversal terasa lebih cepat
 tanpa angka audit yang berubah.
 
+BATAS CAKUPAN PER AUDITOR (temuan roast 15): flag ini TIDAK berlaku
+seragam. Auditor yang membandingkan baseline (audit CTA, verify-all,
+sensus styles) wajib membiarkannya MATI, karena flag mengubah populasi
+node yang terlihat dan menggeser denominator baseline. Dump dan probe
+sekali jalan boleh menyalakannya. Tabel per auditor ini menggantikan
+kesan lama bahwa satu aturan traversal berlaku buat semua: bila ragu,
+flag mati dan catat alasannya di log run.
+
 ## Sumber resmi (URL dicatat, bukan karangan)
 
 - `figma.skipInvisibleInstanceChildren: boolean`: bila aktif, semua properti

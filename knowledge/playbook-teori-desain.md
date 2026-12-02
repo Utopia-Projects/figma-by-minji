@@ -1,6 +1,13 @@
 # Playbook Teori Desain: Minji
 
-_Hasil tulis REL D (studi DKV & teori desain). Kurikulum: `~/workspace/minji/dkv-study-curriculum-2026-11-11.md`. Format entri baku: prinsip: kenapa: penerapan di proyek Dany: kapan TIDAK berlaku. Teori yang belum teruji ke kerjaan nyata berstatus [OPINI] dan tidak dicampur ke entri terbukti._
+_Hasil tulis REL D (studi DKV & teori desain). Kurikulum: `knowledge/kurikulum-studi-dkv.md`. Format entri baku: prinsip: kenapa: penerapan di proyek Dany: kapan TIDAK berlaku. Teori yang belum teruji ke kerjaan nyata berstatus [OPINI] dan tidak dicampur ke entri terbukti._
+
+KARTU OPERASIONAL (temuan roast 18): berkas ini pendalaman, bukan
+gerbang. Butir teori dan UX yang mengikat saat bekerja diringkas
+sebagai kartu pemeriksaan di SKILL.md (bagian 1 sampai 6, ID bagiannya
+stabil) dengan bukti yang diminta per butir. Bila isi berkas ini dan
+SKILL.md berbeda bunyi, yang berlaku SKILL.md, dan selisihnya dicatat
+sebagai pekerjaan dokumentasi.
 
 ---
 

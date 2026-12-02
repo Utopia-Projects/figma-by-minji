@@ -1,6 +1,6 @@
 # Snippet: Cache gambar per aset: satu decode + satu createImage per run
 
-Status: TERDOKUMENTASI 17 Nov 2026 (run cron REL B). Aturan: `ux-best-practice-playbook.md` Efisiensi #11.
+Status: TERDOKUMENTASI 17 Nov 2026 (run cron REL B). Aturan: `knowledge/playbook-best-practice-ux.md` Efisiensi #11.
 Eksekusi + pembuktian (rebuild v9.8 memberi audit identik v9.6/v9.7) menunggu sesi build bersama Dany.
 Nol kuota MCP.
 
@@ -71,8 +71,32 @@ function img(parent, b64, x, y, w, h, name) {
 }
 ```
 
-Perubahan terhadap `img()` lama: tepat satu baris: `figma.createImage(b64bytes(b64))`
-diganti `imgHash(b64)`. Semua situs pemanggil (21×) TIDAK berubah; hasil visual
+PERBAIKAN URUTAN (temuan roast 13, putaran perbaikan Desember 2026):
+cuplikan di atas adalah versi terbit semula dan urutannya cacat. `rect()`
+membuat node DULU, lalu `imgHash(b64)` diselesaikan saat fills diisi:
+bila `createImage` melempar pada byte invalid, satu rect yatim sudah
+terlanjur lahir, dan retry menumpuk rect berikutnya. Klaim "drop-in,
+tepat satu baris" meleset tepat di jalur gagal yang perlu aman. Urutan
+yang benar menyelesaikan hash SEBELUM node apa pun dibuat:
+
+```js
+function img(parent, b64, x, y, w, h, name) {
+  const hash = imgHash(b64); // lempar di sini = belum ada node yang lahir
+  const r = rect(parent, x, y, w, h, null, 0, { name: name });
+  r.fills = [{ type: "IMAGE", imageHash: hash, scaleMode: "FIT" }];
+  return r;
+}
+```
+
+Dibuktikan dengan uji mock Node di repo ini
+(tests/cache-image-mock.test.js, dijalankan tests/run_tests.py):
+urutan terbit meninggalkan 1 rect pada input gagal, urutan perbaikan
+meninggalkan 0, dan retry sesudahnya menghasilkan tepat 1 rect dengan
+hash yang sama.
+
+Perubahan terhadap `img()` lama: pemanggilan `figma.createImage(b64bytes(b64))`
+diganti `imgHash(b64)`, dan (sesudah perbaikan urutan di atas) pemanggilan
+itu dipindah ke sebelum pembuatan rect. Semua situs pemanggil (21×) TIDAK berubah; hasil visual
 identik karena `imageHash` yang dipakai sama persis (hash isi byte).
 
 ## Dampak ke depan (di luar rebuild penuh)
