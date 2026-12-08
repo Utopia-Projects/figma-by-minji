@@ -44,6 +44,8 @@ components:
 
 <Kepribadian brand, protagonis, audiens, dan rasa yang harus muncul. Satu brand, satu protagonis, satu narasi.>
 
+<Asal usul dokumen: catat URL atau rute sumber token, revisi CSS yang dibaca, tanggal cek, permukaan yang dicakup, dan celah pengamatan yang belum terverifikasi. Nilai hasil taksiran wajib ditandai sebagai taksiran.>
+
 ## Colors
 
 - **Primary:** <peran warna utama.>
@@ -51,17 +53,19 @@ components:
 - **Tertiary:** <peran aksen, penggerak interaksi.>
 - **Neutral:** <kanvas dan latar.>
 
+<Petakan pasangan token teks dan latar yang sah beserta konteks pakainya, supaya agent tahu pasangan mana yang harus dipakai dan diuji kontrasnya.>
+
 ## Typography
 
-<Pasangan font dan perannya. Ukuran cair dicatat dengan nilai token sebagai nilai maksimum rentangnya.>
+<Pasangan font dan perannya. Ukuran cair dicatat dengan nilai token sebagai nilai maksimum rentangnya. Petakan tiap token tipografi ke perannya dan tentukan font fallback yang boleh dipakai bila font utama tidak tersedia.>
 
 ## Layout
 
-<Grid, gutter, ritme bab, dan aturan komposisi utama.>
+<Grid, gutter, ritme bab, dan aturan komposisi utama. Sertakan tabel breakpoint per perilaku: lebar tempat navigasi beralih ke menu ringkas, grid berubah kolom, atau tabel berubah menjadi akordeon.>
 
 ## Elevation & Depth
 
-<Aturan bayangan dan kedalaman; bila tidak dipakai, tulis terus terang.>
+<Aturan bayangan dan kedalaman; bila tidak dipakai, tulis terus terang. Petakan tiap tingkat kedalaman ke permukaan dan penggunaannya, termasuk kapan bayangan dipakai dan kapan tidak.>
 
 ## Shapes
 
@@ -69,7 +73,7 @@ components:
 
 ## Motion & Micro-interaction
 
-<Kurva ease, durasi standar, pola reveal, dan penghormatan prefers-reduced-motion.>
+<Kurva ease, durasi standar, pola reveal, dan penghormatan prefers-reduced-motion. Tulis pemicu dan efek tiap mikro-interaksi, misalnya skala saat ditekan, serta responsnya pada mode pengurangan gerak.>
 
 ## Voice & Content Strategy
 
@@ -77,11 +81,11 @@ components:
 
 ## Components
 
-<Komponen kunci dan tokennya; pola bersama seperti lapisan drawer dan modal.>
+<Komponen kunci dan tokennya; pola bersama seperti lapisan drawer dan modal. Daftar keadaan yang relevan per komponen dengan rujukan tokennya, termasuk fokus keyboard, ukuran target sentuh, dan keadaan validasi buat kontrol yang memerlukannya.>
 
 ## Do's and Don'ts
 
-<Aturan keras brand: yang selalu dilakukan dan yang tidak pernah dilakukan.>
+<Aturan keras brand: yang selalu dilakukan dan yang tidak pernah dilakukan. Buat warna aksen, beri pasangan contoh pakai yang benar dan salah pakai, supaya batas peran aksen sebagai aksi, status, atau dekorasi jelas.>
 
 ## Kontrak unit dan spacing (wajib untuk audit token)
 

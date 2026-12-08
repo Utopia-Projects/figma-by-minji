@@ -11,6 +11,10 @@ dijalankan di folder tools/, dengan fixture dan uji di fixtures/ dan
 tests/. Status jujur tiap berkas ada di STATUS.md; cap "terbukti"
 massal sudah dicabut.
 
+## DESIGN.md proyek dibaca dulu
+
+Sebelum menyentuh berkas .fig proyek mana pun, baca DESIGN.md di root proyek itu dan jadikan token serta aturannya acuan yang mengikat. Bila proyek belum punya DESIGN.md, buat dulu dari templat rumah (knowledge/templat-design-md.md di repo ini) dan lint sampai 0 errors sebelum mulai membangun. DESIGN.md adalah kontrak brand proyek; skill ini mengatur cara kerja di kanvas, bukan menggantikan kontrak itu.
+
 ## 0. Alur dari berkas .fig sampai putusan gate
 
 Semua perintah diuji pada 2 Des 2026 di Mac mini dengan figcraft-cli
