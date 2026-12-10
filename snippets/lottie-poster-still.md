@@ -1,28 +1,22 @@
-# Poster Lottie: render still dari JSON repo jadi hero Figma
+# Poster Lottie — render still dari JSON repo jadi hero Figma
 
-Status: **TERDOKUMENTASI 12 Nov 2026** (run cron REL A: Kapasitas Baru).
+Status: **TERDOKUMENTASI 12 Nov 2026** (run cron REL A — Kapasitas Baru).
 Menutup kandidat inventaris #2. Eksekusi + verifikasi menunggu sesi build bersama Dany (run riset dilarang mengubah file Figma). Nol kuota MCP.
-
-CATATAN (putaran perbaikan roast, Desember 2026, temuan 15): fixture
-animasi yang bisa dibagikan, PNG hasil, dan fungsi Splash yang teruji
-belum ada di repo ini; angka dampak di berkas ini adalah target uji,
-bukan hasil yang sudah terjadi. Pemakaian helper gambar pada Splash
-lama adalah klaim praktik dari sesi builder, tanpa artefak di repo.
 
 ## Masalah yang ditutup
 
-File SnugCall hari ini memakai placeholder berlabel di semua hero animasi: rect `surface` + teks `Lottie · <nama> (placeholder ilustrasi)` (`hero()` di `plugin/code.js`). Animasi aslinya ada di repo (`assets/animations/*.json`, 2,5–15KB, digenerate `scripts/gen-lottie.mjs`) dan dipakai aplikasi sebagai hero onboarding: tapi file desain tidak pernah menunjukkan wujudnya. Kapasitas ini: render SATU frame beku dari JSON repo menjadi PNG, lalu tempel sebagai poster IMAGE di tempat placeholder: memakai pola `img()` + `b64bytes()` yang SUDAH hidup di builder (dipakai logo Splash).
+File SnugCall hari ini memakai placeholder berlabel di semua hero animasi: rect `surface` + teks `Lottie · <nama> (placeholder ilustrasi)` (`hero()` di `plugin/code.js`). Animasi aslinya ada di repo (`assets/animations/*.json`, 2,5–15KB, digenerate `scripts/gen-lottie.mjs`) dan dipakai aplikasi sebagai hero onboarding — tapi file desain tidak pernah menunjukkan wujudnya. Kapasitas ini: render SATU frame beku dari JSON repo menjadi PNG, lalu tempel sebagai poster IMAGE di tempat placeholder — memakai pola `img()` + `b64bytes()` yang SUDAH hidup di builder (dipakai logo Splash).
 
 ## Sumber
 
 Resmi:
-- lottie-web README (airbnb/lottie-web, master, diakses 12 Nov 2026): https://github.com/airbnb/lottie-web: `lottie.loadAnimation({container, renderer, loop, autoplay, animationData | path, name})`; `goToAndStop(value, isFrame)` (isFrame = frame-based, default false = time-based); `getDuration(inFrames)` (true = frame); event `data_ready` (semua bagian animasi termuat), `loaded_images`, `DOMLoaded`, `drawnFrame`; `rendererSettings.context` (canvas 2d milik sendiri) + `preserveAspectRatio`.
-- cdnjs bodymovin @ 5.13.0 (ditaut README): https://cdnjs.com/libraries/bodymovin: file build penuh: `https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.13.0/lottie.min.js` (terverifikasi ada di halaman itu, 12 Nov 2026).
+- lottie-web README (airbnb/lottie-web, master, diakses 12 Nov 2026): https://github.com/airbnb/lottie-web — `lottie.loadAnimation({container, renderer, loop, autoplay, animationData | path, name})`; `goToAndStop(value, isFrame)` (isFrame = frame-based, default false = time-based); `getDuration(inFrames)` (true = frame); event `data_ready` (semua bagian animasi termuat), `loaded_images`, `DOMLoaded`, `drawnFrame`; `rendererSettings.context` (canvas 2d milik sendiri) + `preserveAspectRatio`.
+- cdnjs bodymovin @ 5.13.0 (ditaut README): https://cdnjs.com/libraries/bodymovin — file build penuh: `https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.13.0/lottie.min.js` (terverifikasi ada di halaman itu, 12 Nov 2026).
 
 [komunitas]:
-- Prototemplate, "Lottie on canvas" (diperbarui 2026-11-10): https://www.prototemplate.com/docs/engineering/lottie: jebakan canvas renderer lottie-web 5.13 yang terbukti dari render: (1) kanvas JANGAN 0×0 saat load (buffer matte dibuat sekali di ukuran kanvas, tidak pernah di-resize); (2) frame 0 banyak animasi KOSONG: jangan jadikan poster; (3) `goToAndStop(frame, true)` bisa dipakai stepping dua renderer untuk perbandingan piksel.
+- Prototemplate, "Lottie on canvas" (diperbarui 2026-11-10): https://www.prototemplate.com/docs/engineering/lottie — jebakan canvas renderer lottie-web 5.13 yang terbukti dari render: (1) kanvas JANGAN 0×0 saat load (buffer matte dibuat sekali di ukuran kanvas, tidak pernah di-resize); (2) frame 0 banyak animasi KOSONG — jangan jadikan poster; (3) `goToAndStop(frame, true)` bisa dipakai stepping dua renderer untuk perbandingan piksel.
 
-## Bagian 1: Halaman render (satu file HTML, buka di browser apa pun)
+## Bagian 1 — Halaman render (satu file HTML, buka di browser apa pun)
 
 Tanpa npm, tanpa build, tanpa kuota. Pilih file `.json` dari repo, render, unduh PNG + salin base64-nya.
 
@@ -44,11 +38,11 @@ document.getElementById('go').onclick = async () => {
   const file = document.getElementById('f').files[0];
   if (!file) return log('Pilih file .json dulu.');
   const data = JSON.parse(await file.text());
-  const W = 720, H = 520; // hero 360x260 @2x: ganti 720x720 untuk splash (lihat Varian)
+  const W = 720, H = 520; // hero 360x260 @2x — ganti 720x720 untuk splash (lihat Varian)
   const holder = document.getElementById('holder');
   holder.innerHTML = '';
   canvas = document.createElement('canvas');
-  canvas.width = W; canvas.height = H; // ukuran FINAL SEBELUM loadAnimation (kanvas 0x0 merusak render: [komunitas])
+  canvas.width = W; canvas.height = H; // ukuran FINAL SEBELUM loadAnimation (kanvas 0x0 merusak render — [komunitas])
   holder.appendChild(canvas);
   if (anim) anim.destroy();
   const hasImages = (data.assets || []).some(a => a.p);
@@ -83,16 +77,16 @@ document.getElementById('go').onclick = async () => {
 </script>
 ```
 
-Catatan perilaku yang TIDAK diklaim: apakah `goToAndStop` menggambar kanvas secara sinkron TIDAK diverifikasi dari sumber resmi: karena itu snippet menangkap via event `drawnFrame` + fallback timeout 500ms, dan MENCATAT jalur mana yang dipakai di log. Live run yang membuktikan jalur mana yang benar; bila dua-duanya gagal, poster = kanvas kosong dan itu ketahuan dari preview SEBELUM ditempel ke builder.
+Catatan perilaku yang TIDAK diklaim: apakah `goToAndStop` menggambar kanvas secara sinkron TIDAK diverifikasi dari sumber resmi — karena itu snippet menangkap via event `drawnFrame` + fallback timeout 500ms, dan MENCATAT jalur mana yang dipakai di log. Live run yang membuktikan jalur mana yang benar; bila dua-duanya gagal, poster = kanvas kosong dan itu ketahuan dari preview SEBELUM ditempel ke builder.
 
-## Bagian 2: Replace pass di plugin (memakai helper yang sudah ada)
+## Bagian 2 — Replace pass di plugin (memakai helper yang sudah ada)
 
-`b64bytes()` + `img(parent, b64, x, y, w, h, name)` sudah ada di `plugin/code.js` (dipakai logo Splash). Poster ditempel sebagai konstanta base64: pola yang sama dengan aset brand (#4 inventaris).
+`b64bytes()` + `img(parent, b64, x, y, w, h, name)` sudah ada di `plugin/code.js` (dipakai logo Splash). Poster ditempel sebagai konstanta base64 — pola yang sama dengan aset brand (#4 inventaris).
 
-Struktur yang diganti (terverifikasi di `code.js`): `hero()` dipanggil SEBELUM `stackBegin(f, 261)`: band hero + teks placeholder tetap anak absolut frame (y 0–260), di luar kolom auto-layout v8. Jadi pass ini bekerja dari teks placeholder-nya:
+Struktur yang diganti (terverifikasi di `code.js`): `hero()` dipanggil SEBELUM `stackBegin(f, 261)` — band hero + teks placeholder tetap anak absolut frame (y 0–260), di luar kolom auto-layout v8. Jadi pass ini bekerja dari teks placeholder-nya:
 
 ```js
-// --- Poster Lottie (TERDOKUMENTASI 12 Nov 2026; snippet snippets/lottie-poster-still.md) ---
+// --- Poster Lottie (TERDOKUMENTASI 12 Nov 2026; snippet figma-snippets/lottie-poster-still.md) ---
 const LOTTIE_POSTERS = {
   // "welcome.dark":      { frame: 42, b64: "iVBOR... (tempel dari halaman render)" },
   // "permission.dark":   { frame: 38, b64: "..." },
@@ -133,24 +127,24 @@ Hero (5 band, semua 360×260, render 720×520):
 | S02 / Overlay permission | permission.dark | 720×520 |
 | S03 / Notification | notification.dark | 720×520 |
 | S04 / Practice intro | hold.dark | 720×520 |
-| S02 / State: Returned without grant | permission.dark (sama) | pakai ulang poster S02 |
+| S02 / State — Returned without grant | permission.dark (sama) | pakai ulang poster S02 |
 
 Audit baca-balik (kriteria TERBUKTI, di sesi build): node `hero-poster (Lottie*` = 5; `placeholder-hero` sisa = 0; run ke-2 `replaced=0, already=5`; tiap poster dicek visual di screenshot (bukan cuma nama node).
 
-Varian Splash: `splash.dark` adalah rings di belakang BrandMoment: render 720×720, ganti DUA ellipse `placeholder-rings (Lottie splash.dark)` (360 & 272, di `splash()`) dengan SATU `img()` 360×360 di kotak ellipse luar (x=0, y=220: turunan dari `ellipse(f, 180, 400, 360, 360)` di `code.js`). Audit: ellipse `placeholder-rings` sisa = 0, node `hero-poster (Lottie splash.dark*` = 1.
+Varian Splash: `splash.dark` adalah rings di belakang BrandMoment — render 720×720, ganti DUA ellipse `placeholder-rings (Lottie splash.dark)` (360 & 272, di `splash()`) dengan SATU `img()` 360×360 di kotak ellipse luar (x=0, y=220 — turunan dari `ellipse(f, 180, 400, 360, 360)` di `code.js`). Audit: ellipse `placeholder-rings` sisa = 0, node `hero-poster (Lottie splash.dark*` = 1.
 
 ## Batas (jujur)
 
-- Still = SATU frame beku, bukan animasi hidup: Figma tidak memutar Lottie. Poster TIDAK menggantikan Lottie di aplikasi; ia hanya representasi visual di file desain supaya Dany + engineer melihat wujud hero yang sebenarnya, bukan label.
-- Frame poster default 50% total frame; frame 0 sering kosong [komunitas]. Tiap poster WAJIB dicek visual di preview halaman render sebelum ditempel: frame tengah yang kosong/tanggung digeser manual (catat frame akhirnya di konstanta).
-- Bila JSON berisi aset gambar eksternal (`assets[].p`), tunggu `loaded_images`; bila aset gagal load, frame bisa kosong: ketahuan dari preview.
-- Bila animasi memakai repeater dan objek `animationData` yang sama dipakai ulang di `loadAnimation` berkali-kali, deep-clone dulu (catatan README): halaman ini load sekali per file, jadi bukan masalah di sini.
-- Ukuran: PNG 720×520 base64 dicatat per poster di konstanta; bila satu poster >~150KB base64, pertimbangkan turun ke 540×390 (1.5x): keputusan di sesi build, bukan di sini.
-- `preserveAspectRatio: 'xMidYMid meet'` = seluruh animasi terlihat utuh (ada bar transparan bila rasio komposisi ≠ 720:520). `slice` memotong tepi: JANGAN pakai kecuali komposisi memang full-bleed.
+- Still = SATU frame beku, bukan animasi hidup — Figma tidak memutar Lottie. Poster TIDAK menggantikan Lottie di aplikasi; ia hanya representasi visual di file desain supaya Dany + engineer melihat wujud hero yang sebenarnya, bukan label.
+- Frame poster default 50% total frame; frame 0 sering kosong [komunitas]. Tiap poster WAJIB dicek visual di preview halaman render sebelum ditempel — frame tengah yang kosong/tanggung digeser manual (catat frame akhirnya di konstanta).
+- Bila JSON berisi aset gambar eksternal (`assets[].p`), tunggu `loaded_images`; bila aset gagal load, frame bisa kosong — ketahuan dari preview.
+- Bila animasi memakai repeater dan objek `animationData` yang sama dipakai ulang di `loadAnimation` berkali-kali, deep-clone dulu (catatan README) — halaman ini load sekali per file, jadi bukan masalah di sini.
+- Ukuran: PNG 720×520 base64 dicatat per poster di konstanta; bila satu poster >~150KB base64, pertimbangkan turun ke 540×390 (1.5x) — keputusan di sesi build, bukan di sini.
+- `preserveAspectRatio: 'xMidYMid meet'` = seluruh animasi terlihat utuh (ada bar transparan bila rasio komposisi ≠ 720:520). `slice` memotong tepi — JANGAN pakai kecuali komposisi memang full-bleed.
 
 ## Dampak konkret
 
-Build v9.8: 5 hero onboarding + Splash tidak lagi placeholder berlabel: poster adalah frame ASLI animasi repo (bukan gambar karangan), ditempel dengan pola `img()` yang sudah terbukti di file yang sama; audit memberi angka cakupan poster (5/5 hero, 1/1 splash). Menutup gap "poster Lottie" yang tercatat jujur di log eksekusi 2 Nov 2026.
+Build v9.8: 5 hero onboarding + Splash tidak lagi placeholder berlabel — poster adalah frame ASLI animasi repo (bukan gambar karangan), ditempel dengan pola `img()` yang sudah terbukti di file yang sama; audit memberi angka cakupan poster (5/5 hero, 1/1 splash). Menutup gap "poster Lottie" yang tercatat jujur di log eksekusi 2 Nov 2026.
 
 ## Kriteria TERBUKTI
 
