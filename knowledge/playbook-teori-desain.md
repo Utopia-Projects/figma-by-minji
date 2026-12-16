@@ -492,3 +492,50 @@ M2 ditutup 13 Des 2026 sesudah enam topik: anatomi huruf, klasifikasi, pairing, 
 
 ### Sisa M2
 Tidak ada. M2 TUTUP 13 Des 2026. Modul aktif berikutnya: **M3 (Teori warna)**, topik pertama mengikuti urutan kurikulum pada giliran REL D berikutnya.
+
+## Teori #10: Roda dan harmoni warna, sudut hue adalah keputusan (M3 Teori warna, topik 1)
+_Tanggal: 17 Des 2026 (run cron REL D). Status: TERDOKUMENTASI._
+
+### Prinsip
+Harmoni warna bukan daftar pasangan yang "cocok". Ia adalah **geometri sudut di roda hue plus hierarki porsi**: warna mana yang dominan, warna mana yang menopang, dan warna mana yang hanya boleh jadi aksen. Resep klasiknya semua bisa dinyatakan sebagai sudut:
+1. **Monokromatik**: satu hue, divariasi value dan saturasi. Paling menyatu, paling miskin alat pembeda informasi.
+2. **Analog**: hue bertetangga di roda. Tenang dan kohesif, tetapi kontras hue-nya kecil sehingga hierarki harus datang dari value, saturasi, dan porsi.
+3. **Komplementer**: dua hue berhadapan, 180 derajat. Kontras hue maksimum dan energi tinggi, tetapi mudah terasa keras bila kedua warna sama besar porsinya dan sama jenuh.
+4. **Split-complementary**: satu hue dasar plus dua tetangga komplemennya (sekitar 150 dan 210 derajat dari dasar). Menjaga ketegangan komplementer sambil melunakkan tabrakan langsungnya.
+5. **Triadik**: tiga hue berjarak 120 derajat. Seimbang dan hidup, tetapi tiga suara sama keras adalah resep keramaian; satu tetap wajib dominan.
+6. **Tetradik**: dua pasang komplementer. Paling kaya, paling sulit diseimbangkan; jumlah yang sama rata dari tiap warna adalah cara tercepat merusaknya.
+
+Dua pengikat membuat resep itu bisa dipakai, bukan sekadar dihafal. Pertama, **model rodanya wajib disebut**. Roda pelukis RYB memasangkan merah dengan hijau; teori warna modern untuk cahaya dan layar memasangkan merah dengan cyan, hijau dengan magenta, biru dengan kuning. Sudut yang sama di model yang berbeda menunjuk warna yang berbeda, jadi klaim harmoni tanpa model adalah klaim tanpa satuan. Kedua, **sudut saja tidak cukup**: hue, value, dan saturasi bekerja bersama. IxDF menempatkan pemilihan warna dominan, konsultasi roda, hierarki peran warna, lalu kontras sebagai langkah berurutan, bukan pilihan bebas. Material Design 3 memberi versi sistemnya: warna yang berdekatan di spektrum hue cenderung terasa lebih harmonis, dan warna semantik digeser hue-nya mendekati warna pengguna secukupnya sampai terasa satu keluarga, tanpa kehilangan identitas maknanya.
+
+### Kenapa
+- **Mata membaca hubungan, bukan warna lepas.** Satu hijau tidak berarti apa-apa sendirian. Ia terasa tenang di tengah keluarga hijau analog, dan terasa berteriak di sebelah komplemennya. Yang dirancang desainer adalah hubungannya.
+- **Porsi adalah separuh harmoni.** Komplementer 50:50 yang sama jenuh saling berebut dominasi (Teori #1). Komplementer yang sama dengan porsi dominan, penopang, dan aksen kecil terbaca sebagai hierarki. Resep sudut tanpa porsi hanya separuh keputusan.
+- **Analog membeli ketenangan dengan harga pembeda.** Keluarga hue yang rapat menyatu dengan mudah, tetapi status, kategori, dan aksi di dalamnya harus dibedakan oleh value, bentuk, ikon, atau teks. Itu nyambung langsung ke Best Practice #20: warna tidak pernah jadi satu-satunya pembawa makna.
+- **Aksen jauh dari keluarga adalah alat perhatian yang mahal.** Semakin jauh sudut aksen dari hue dominan, semakin keras ia bicara. Karena itu aksen komplementer dan triadik wajib dibelanjakan ke satu hal terpenting di permukaan, bukan disebar ke dekorasi.
+
+### Penerapan di proyek Dany (contoh nyata, bukan rencana)
+- **SnugCall: keluarga analog rapat, aksen semantik di sudut jauh, terukur dari token nyata.** Hue HSL token dark diukur 17 Des 2026 dari nilai di `SOURCE-FACTS-V2.md`: background 165, surface 161, surfaceSoft 152, border 153, action 151, onAction 160, textPrimary 140, textSecondary 145. Delapan token inti hidup dalam rentang 140 sampai 165 derajat, lebar 25 derajat: itu keluarga monokromatik-analog yang sangat rapat, dan memang itu rasa tenangnya. Dua warna semantik duduk jauh di luar keluarga: errorSurface 358 dan onError 6 (sekitar 153 derajat dari action 151, dekat wilayah komplemen 331 tetapi tidak persis), warning 37 (114 derajat dari action, dekat titik triadik 31). Catatan jujur: kedekatan sudut itu hasil ukur, bukan bukti niat perancang token; yang bisa diklaim adalah strukturnya bekerja seperti resepnya, keluarga rapat untuk permukaan dan sudut jauh hanya untuk makna bahaya dan peringatan. Konsekuensi gate: hue baru yang masuk ke SnugCall wajib dinyatakan sudutnya terhadap action 151 dan perannya, bukan sekadar "warnanya enak".
+- **Gandeng: satu hue dominan per permukaan, aksen jauh hanya untuk aksi.** Katalog demo dan story boleh berganti keluarga warna antarpermukaan, tetapi di dalam satu permukaan hanya satu keluarga yang memimpin. Aksen komplementer atau triadik dipakai untuk CTA dan harga, bukan untuk bingkai, ikon, dan latar sekaligus.
+- **Zelmira: analog hangat untuk rasa, split-complementary untuk tombol.** Kehangatan toko anak paling murah dibeli keluarga analog hangat. Tombol beli dan penanda stok adalah tempat aksen sudut jauh dibelanjakan, dengan isyarat non-warna pendamping sesuai Best Practice #20.
+- **Utopy: triadik dan tetradik hanya dengan dominasi tertulis.** Permukaan bento dan katalog produk mengundang banyak warna. Di sana resep boleh kaya asal porsinya dinyatakan: satu dominan, sisanya penopang dan aksen. Empat warna sama rata adalah temuan, bukan keberanian.
+
+### Aturan gate baru (dampak konkret, berlaku mulai vonis berikutnya)
+Dua pertanyaan bernama masuk checklist, melengkapi enam belas pertanyaan M1 dan M2:
+17. **"Harmoninya apa, dominannya siapa?"** Sebut resepnya (monokromatik, analog, komplementer, split-complementary, triadik, tetradik), model rodanya, dan porsi perannya: dominan, penopang, aksen. Permukaan tanpa dominan yang bisa disebut adalah temuan, berapa pun indahnya tiap warna.
+18. **"Aksennya di sudut berapa?"** Untuk tiap warna di luar keluarga dominan, sebut hue-nya, jarak sudutnya dari hue dominan, dan makna yang dibeli jarak itu. Aksen sudut jauh tanpa makna semantik atau aksi terpenting adalah dekorasi berbiaya perhatian dan wajib ditarik mendekat atau dicabut.
+Plus aturan pendamping: warna semantik (error, warning, sukses) dikecualikan dari resep harmoni tetapi tidak dari pengukuran. Sudutnya tetap dicatat, dan identitas maknanya tidak boleh digeser demi keindahan, persis batas yang dipakai Material saat mengharmoniskan warna semantik.
+
+### Kapan TIDAK berlaku
+- **Warna semantik dan keselamatan.** Merah error dan kuning peringatan tidak dipilih dari roda harmoni; mereka dipilih dari konvensi makna. Menggesernya sampai "cocok" dengan keluarga merek sampai maknanya kabur adalah kegagalan, bukan harmoni.
+- **Buta warna merah-hijau.** Pasangan komplementer merah dan hijau kehilangan kontrasnya pada protanopia dan deuteranopia. Resep yang sah di roda bisa tetap gagal di mata pengguna; isyarat kedua non-warna tetap wajib (Best Practice #20).
+- **Harmoni bukan kontras dan bukan aksesibilitas.** Dua warna bisa harmonis dan tetap tidak terbaca. Rasio kontras teks dan elemen interaktif dinilai terpisah dan tidak bisa ditukar dengan keindahan hubungan hue.
+- **Data kategorikal.** Grafik dengan banyak kategori butuh hue yang bisa dibedakan, bukan keluarga analog yang menyatu. Di sana keterbedaan mengalahkan ketenangan, dan label langsung tetap pendamping wajib.
+- **Merek yang sudah terkunci.** Bila warna merek klien sudah tetap, harmoni bekerja di sekitarnya lewat value, saturasi, dan porsi, bukan dengan menggeser hue merek. Resep adalah alat menyusun, bukan izin mengubah identitas.
+
+### Sumber
+- Interaction Design Foundation, "What is Color Harmony?" (dibaca langsung 17 Des 2026): roda warna primer, sekunder, tersier; hue, value, saturasi; langkah memilih warna dominan, konsultasi roda, hierarki peran, kontras; tujuh skema monokromatik, analog (tiga warna bersebelahan), komplementer (pasangan berhadapan, pasangan modern merah-cyan, hijau-magenta, biru-kuning), triadik (120 derajat), split-complementary (komplemen plus tetangganya, melunakkan efek keras komplementer), tetradik (dua pasang komplementer, wajib satu dominan, jumlah sama rata merusak), square (90 derajat); merah dan hijau kehilangan kontras pada protanopia dan deuteranopia; warna tidak boleh jadi indikator makna tunggal. URL: https://www.interaction-design.org/literature/topics/color-harmony
+- Material Design 3, "Designing Harmony into Dynamic Color" (terbit 10 Feb 2022, dibaca langsung 17 Des 2026): warna semantik seperti error merah menyatakan makna konvensional dan tidak ikut berubah; warna yang berdekatan di spektrum hue cenderung terasa lebih harmonis; hue dihitung 0 sampai 360; harmoni dicapai dengan menggeser hue warna semantik mendekati warna pengguna sampai terasa satu keluarga tanpa kehilangan identitas maknanya. URL: https://m3.material.io/blog/dynamic-color-harmony
+- Pengukuran token SnugCall (17 Des 2026): hue HSL dihitung dengan Python `colorsys.rgb_to_hls` dari nilai hex dark di `~/workspace/snugcall-figma/SOURCE-FACTS-V2.md`. Hasil: background 165, surface 161, surfaceSoft 152, border 153, action 151, onAction 160, textPrimary 140, textSecondary 145, errorSurface 358, onError 6, warning 37. Rentang keluarga inti 140 sampai 165 derajat.
+
+### Sisa M3
+Topik 1 (roda dan harmoni) selesai 17 Des 2026. Berikutnya mengikuti urutan kurikulum M3: warna sebagai sistem (primer ke semantik ke komponen).
